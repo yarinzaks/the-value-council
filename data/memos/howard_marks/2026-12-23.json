@@ -1,0 +1,1488 @@
+[
+  {
+    "agent": "howard_marks",
+    "ticker": "VISN",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:54:00.814454+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "VISN",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "A screen showing a P/E of 0.48, an earnings yield of 207.77% and an FCF yield of 26.77% looks like a screaming bargain, and the first-level reaction is to buy more.",
+        "non_consensus_view": "A 207% earnings yield is not a bargain. It is a number that asks for explanation. It most likely reflects a non-recurring item or a data artifact, and the snapshot does not say which. The FCF yield of 26.77% is more believable but its durability is unverified. I keep what I own, I don't extrapolate, and I don't add on a number I cannot explain.",
+        "why_consensus_might_be_wrong": "Screens reward whatever looks cheapest on trailing figures. If the earnings are a one-time gain, the real multiple is much higher and the 'cheapness' vanishes. If they are real and recurring, the market is mispricing the stock badly and it would be odd for that to persist. I can't tell which from the data in front of me."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings and free cash flow prove durable; the market re-rates the shares",
+            "probability_pct": 30.0,
+            "return_pct": 35.0
+          },
+          {
+            "scenario": "Results are decent but not extraordinary; the shares drift with the market",
+            "probability_pct": 40.0,
+            "return_pct": 8.0
+          },
+          {
+            "scenario": "Headline earnings prove largely one-off; the shares fade as the multiple is reset",
+            "probability_pct": 22.0,
+            "return_pct": -20.0
+          },
+          {
+            "scenario": "Deeper impairment, with fundamentals worse than the headline figures suggest",
+            "probability_pct": 8.0,
+            "return_pct": -45.0
+          }
+        ],
+        "expected_return_pct": 5.7
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "That the reported earnings (P/E 0.48) reflect recurring earning power rather than a one-time item or data error; I cannot verify this from the snapshot",
+          "That the 26.77% FCF yield is sustainable; no multi-year cash flow history is in the snapshot",
+          "That debt_to_equity of 0.0 reflects a genuinely unlevered balance sheet and not untagged debt",
+          "That the Neutral market temperature (median P/E 20.02, 45.5% of companies with negative net income) does not deteriorate sharply",
+          "The credit cycle: interest rates, spreads and lending standards are not in the snapshot, so I have not checked them"
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.4,
+      "thesis_en": "I start with the pendulum: the market is neither euphoric nor panicked. The median P/E is about 20 and 45.5% of companies show negative net income, so I read it as Neutral and I stay selective. I own VISN, up 13.43% in 35 days, and the question is whether to keep it. A P/E of 0.48 and an earnings yield above 200% are not reasons to celebrate; they are reasons to ask what is hiding in the number, and the snapshot doesn't answer. The 26.77% FCF yield and the reported zero debt-to-equity are encouraging, but with unverified earnings quality I won't add, and I won't sell a gain-bearing position on a data question alone. I hold, keep it modest, and remember that you can't predict, you can prepare.",
+      "thesis_he": "\u05d0\u05e0\u05d9 \u05de\u05ea\u05d7\u05d9\u05dc \u05de\u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea: \u05d4\u05e9\u05d5\u05e7 \u05dc\u05d0 \u05d1\u05d0\u05d5\u05e4\u05d5\u05e8\u05d9\u05d4 \u05d5\u05d2\u05dd \u05dc\u05d0 \u05d1\u05e4\u05d0\u05e0\u05d9\u05e7\u05d4. \u05de\u05db\u05e4\u05d9\u05dc \u05d4\u05e8\u05d5\u05d5\u05d7 \u05d4\u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05d4\u05d5\u05d0 \u05db-20 \u05d5-45.5% \u05de\u05d4\u05d7\u05d1\u05e8\u05d5\u05ea \u05de\u05e6\u05d9\u05d2\u05d5\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e0\u05e7\u05d9 \u05e9\u05dc\u05d9\u05dc\u05d9, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05e7\u05d5\u05e8\u05d0 \u05d0\u05ea \u05d4\u05e9\u05d5\u05e7 \u05db\u05e0\u05d9\u05d9\u05d8\u05e8\u05dc\u05d9 \u05d5\u05e0\u05e9\u05d0\u05e8 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1-VISN, \u05e2\u05dd \u05e2\u05dc\u05d9\u05d9\u05d4 \u05e9\u05dc 13.43% \u05d1-35 \u05d9\u05de\u05d9\u05dd, \u05d5\u05d4\u05e9\u05d0\u05dc\u05d4 \u05d4\u05d9\u05d0 \u05d0\u05dd \u05dc\u05d4\u05de\u05e9\u05d9\u05da \u05dc\u05d4\u05d7\u05d6\u05d9\u05e7. \u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 0.48 \u05d5\u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc \u05de\u05e2\u05dc 200% \u05d0\u05d9\u05e0\u05dd \u05e1\u05d9\u05d1\u05d4 \u05dc\u05d7\u05d2\u05d5\u05d2. \u05d4\u05dd \u05e1\u05d9\u05d1\u05d4 \u05dc\u05e9\u05d0\u05d5\u05dc \u05de\u05d4 \u05de\u05e1\u05ea\u05ea\u05e8 \u05d1\u05de\u05e1\u05e4\u05e8, \u05d5\u05d4\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u05e9\u05d1\u05d9\u05d3\u05d9 \u05d0\u05d9\u05e0\u05dd \u05e2\u05d5\u05e0\u05d9\u05dd \u05e2\u05dc \u05db\u05da. \u05ea\u05e9\u05d5\u05d0\u05ea \u05ea\u05d6\u05e8\u05d9\u05dd \u05d4\u05de\u05d6\u05d5\u05de\u05e0\u05d9\u05dd \u05d4\u05d7\u05d5\u05e4\u05e9\u05d9 \u05e9\u05dc 26.77% \u05d5\u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05d0\u05e4\u05e1 \u05de\u05e2\u05d5\u05d3\u05d3\u05d9\u05dd, \u05d0\u05d1\u05dc \u05db\u05e9\u05d0\u05d9\u05db\u05d5\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7 \u05dc\u05d0 \u05de\u05d0\u05d5\u05de\u05ea\u05ea \u05d0\u05e0\u05d9 \u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3, \u05d5\u05d0\u05e0\u05d9 \u05d2\u05dd \u05dc\u05d0 \u05de\u05d5\u05db\u05e8 \u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4 \u05e8\u05d5\u05d5\u05d7\u05d9\u05ea \u05e8\u05e7 \u05d1\u05d2\u05dc\u05dc \u05e1\u05d9\u05de\u05df \u05e9\u05d0\u05dc\u05d4 \u05d1\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7, \u05e9\u05d5\u05de\u05e8 \u05e2\u05dc \u05d2\u05d5\u05d3\u05dc \u05e6\u05e0\u05d5\u05e2, \u05d5\u05e0\u05d6\u05db\u05e8 \u05e9\u05d0\u05d9 \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d7\u05d6\u05d5\u05ea, \u05d0\u05e4\u05e9\u05e8 \u05e8\u05e7 \u05dc\u05d4\u05ea\u05db\u05d5\u05e0\u05df.",
+      "criteria_passed": [
+        "Debt-to-equity reported at 0.0, below the 1.0 gate (assuming debt is fully tagged)",
+        "Earnings yield and FCF yield both positive (FCF yield 26.77%)",
+        "Market temperature is Neutral, so there is no hot-cycle disqualifier",
+        "No dividend or leverage issue; the position is long-only and unlevered"
+      ],
+      "criteria_failed": [
+        "Earnings quality could not be checked: a P/E of 0.48 and an earnings yield of 207.77% are not credible as recurring figures without explanation",
+        "Interest rates, credit spreads and lending standards are not in the snapshot, so I could not complete the credit-cycle check",
+        "No multi-year cash flow, margin or revenue history is available to test durability",
+        "Breadth is weak: 45.5% of companies in the market sample show negative net income"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 12,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "You can't predict. You can prepare."
+    },
+    "input_tokens": 563,
+    "output_tokens": 3075,
+    "cache_write_tokens": 18177,
+    "cache_read_tokens": 0,
+    "prompt_chars": 1135,
+    "prompt_sha256": "9e068c05e4def87d0d03498f399f1482583bcb9686515ea1b1809d228c805b04"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "CTVA",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:54:25.411231+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "CTVA",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "A 40% fall in 83 days, a P/E of 4.74 and a 9.39% dividend yield tell me the market is pricing something badly wrong: either earnings that will not last, or a payout that will be cut. The crowd is selling first and asking questions later.",
+        "non_consensus_view": "I won't extrapolate the decline in either direction. The snapshot shows positive earnings, a debt-to-equity of 0.14, and an earnings yield of 21.1%. None of my thesis-break tests has fired, so I keep the shares, but I will not add until I understand why the price fell.",
+        "why_consensus_might_be_wrong": "Prices that fall this far can overshoot fundamentals, and that is where my opportunities come from. The pessimists may also be right, and the very cheap multiple may be a trap built on peak earnings or unreliable data. I cannot tell which from this snapshot, so I will not pretend to."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings prove durable, the market re-rates from a depressed multiple, and the dividend is maintained",
+            "probability_pct": 30.0,
+            "return_pct": 60.0
+          },
+          {
+            "scenario": "Earnings and the payout hold but the stock stays derated, so the return is mostly income",
+            "probability_pct": 40.0,
+            "return_pct": 10.0
+          },
+          {
+            "scenario": "Earnings prove peak or non-recurring, the dividend is cut, and the multiple stays depressed or falls further",
+            "probability_pct": 30.0,
+            "return_pct": -40.0
+          }
+        ],
+        "expected_return_pct": 10.0
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "The reported earnings, free cash flow and dividend yield are accurate and recurring; I cannot verify that from this snapshot",
+          "I do not know why the price fell about 40% since the 2026-10-01 entry",
+          "Book equity and the full-year earnings result are not reported in this snapshot, so I could not check two of my thesis-break tests directly",
+          "The market-wide median dividend yield reads 0.0%, which looks odd, so I give little weight to the yield vote in the temperature gauge",
+          "I do not know the path of rates, credit conditions or the sector's cycle"
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.4,
+      "thesis_en": "Before I look at the security, I look at the pendulum, and it reads Neutral: not hot enough to demand cash, not cold enough to call for aggressive buying, with a large share of companies reporting negative earnings. Against that backdrop I own this stock and I'm down 40.34% in 83 days, but a price decline alone is never a reason to sell. Debt-to-equity is 0.14, earnings are positive, and the P/E is 4.74, so none of my thesis-break tests has fired. Still, a 21.1% earnings yield and a 44.3% free-cash-flow yield are the sort of numbers that make me ask what the market knows that I don't. Risk is not what's going down in price, it's what you thought couldn't, so I hold, refuse to average down on a falling price, and wait to understand why before adding.",
+      "thesis_he": "\u05dc\u05e4\u05e0\u05d9 \u05e9\u05d0\u05e0\u05d9 \u05d1\u05d5\u05d7\u05df \u05d0\u05ea \u05d4\u05de\u05e0\u05d9\u05d4, \u05d0\u05e0\u05d9 \u05d1\u05d5\u05d7\u05df \u05d0\u05ea \u05de\u05e6\u05d1 \u05d4\u05e0\u05d3\u05e0\u05d3\u05d4 \u05e9\u05dc \u05d4\u05e9\u05d5\u05e7, \u05d5\u05d4\u05d9\u05d0 \u05d1\u05de\u05e6\u05d1 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9: \u05dc\u05d0 \u05d7\u05de\u05d4 \u05de\u05e1\u05e4\u05d9\u05e7 \u05db\u05d3\u05d9 \u05dc\u05d3\u05e8\u05d5\u05e9 \u05de\u05d6\u05d5\u05de\u05df, \u05d5\u05dc\u05d0 \u05e7\u05e8\u05d4 \u05de\u05e1\u05e4\u05d9\u05e7 \u05db\u05d3\u05d9 \u05dc\u05d4\u05e6\u05d3\u05d9\u05e7 \u05e7\u05e0\u05d9\u05d9\u05d4 \u05d0\u05d2\u05e8\u05e1\u05d9\u05d1\u05d9\u05ea, \u05d5\u05d1\u05e0\u05d5\u05e1\u05e3 \u05d7\u05dc\u05e7 \u05d2\u05d3\u05d5\u05dc \u05de\u05d4\u05d7\u05d1\u05e8\u05d5\u05ea \u05de\u05d3\u05d5\u05d5\u05d7\u05d5\u05ea \u05e2\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc\u05d9\u05dc\u05d9. \u05e2\u05dc \u05e8\u05e7\u05e2 \u05d6\u05d4 \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1\u05de\u05e0\u05d9\u05d4 \u05d5\u05e0\u05de\u05e6\u05d0 \u05d1\u05d4\u05e4\u05e1\u05d3 \u05e9\u05dc 40.34% \u05ea\u05d5\u05da 83 \u05d9\u05de\u05d9\u05dd, \u05d0\u05d1\u05dc \u05d9\u05e8\u05d9\u05d3\u05ea \u05de\u05d7\u05d9\u05e8 \u05dc\u05d1\u05d3\u05d4 \u05d0\u05d9\u05e0\u05d4 \u05e1\u05d9\u05d1\u05d4 \u05dc\u05de\u05db\u05d5\u05e8. \u05d4\u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e2\u05d5\u05de\u05d3 \u05e2\u05dc 0.14, \u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d7\u05d9\u05d5\u05d1\u05d9\u05d9\u05dd \u05d5\u05de\u05db\u05e4\u05d9\u05dc \u05d4\u05e8\u05d5\u05d5\u05d7 \u05d4\u05d5\u05d0 4.74, \u05d5\u05dc\u05db\u05df \u05d0\u05e3 \u05d0\u05d7\u05d3 \u05de\u05de\u05d1\u05d7\u05e0\u05d9 \u05e9\u05d1\u05d9\u05e8\u05ea \u05d4\u05ea\u05d6\u05d4 \u05e9\u05dc\u05d9 \u05dc\u05d0 \u05d4\u05d5\u05e4\u05e2\u05dc. \u05d5\u05e2\u05d3\u05d9\u05d9\u05df, \u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 21.1% \u05d5\u05ea\u05e9\u05d5\u05d0\u05ea \u05ea\u05d6\u05e8\u05d9\u05dd \u05de\u05d6\u05d5\u05de\u05e0\u05d9\u05dd \u05d7\u05d5\u05e4\u05e9\u05d9 \u05e9\u05dc 44.3% \u05d4\u05dd \u05de\u05e1\u05e4\u05e8\u05d9\u05dd \u05e9\u05d2\u05d5\u05e8\u05de\u05d9\u05dd \u05dc\u05d9 \u05dc\u05e9\u05d0\u05d5\u05dc \u05de\u05d4 \u05d4\u05e9\u05d5\u05e7 \u05d9\u05d5\u05d3\u05e2 \u05e9\u05d0\u05e0\u05d9 \u05dc\u05d0 \u05d9\u05d5\u05d3\u05e2. \u05e1\u05d9\u05db\u05d5\u05df \u05d4\u05d5\u05d0 \u05dc\u05d0 \u05de\u05d4 \u05e9\u05d9\u05d5\u05e8\u05d3 \u05d1\u05de\u05d7\u05d9\u05e8, \u05d0\u05dc\u05d0 \u05de\u05d4 \u05e9\u05d7\u05e9\u05d1\u05ea \u05e9\u05dc\u05d0 \u05d9\u05db\u05d5\u05dc \u05dc\u05e8\u05d3\u05ea. \u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7, \u05dc\u05d0 \u05de\u05e6\u05d8\u05e8\u05e3 \u05dc\u05d9\u05e8\u05d9\u05d3\u05d4 \u05d1\u05e7\u05e0\u05d9\u05d9\u05d4 \u05e0\u05d5\u05e1\u05e4\u05ea, \u05d5\u05de\u05de\u05ea\u05d9\u05df \u05dc\u05d4\u05d1\u05d9\u05df \u05de\u05d3\u05d5\u05e2 \u05d4\u05de\u05d7\u05d9\u05e8 \u05e0\u05e4\u05dc \u05dc\u05e4\u05e0\u05d9 \u05e9\u05d0\u05d5\u05e1\u05d9\u05e3.",
+      "criteria_passed": [
+        "Debt-to-equity 0.14, below the 1.0 gate",
+        "P/E 4.74, positive earnings (no full-year loss indicated)",
+        "Earnings yield 21.1% and free-cash-flow yield 44.3% (valuation is not demanding)",
+        "Market temperature Neutral, so no hot-cycle forced exit",
+        "No thesis-break trigger fired on the available data"
+      ],
+      "criteria_failed": [
+        "Reason for the roughly 40% price drop is not identified",
+        "Book equity is not reported in this snapshot, so that check could not be performed",
+        "Sustainability of the 9.39% dividend yield and 44.3% FCF yield cannot be verified",
+        "Cannot rule out a falling knife without more information, so no add"
+      ],
+      "position_size_pct": 2.0,
+      "expected_holding_period_months": 24,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [
+          12.705
+        ],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "Risk is not what's going down in price \u2014 it's what you thought couldn't."
+    },
+    "input_tokens": 571,
+    "output_tokens": 2898,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1163,
+    "prompt_sha256": "b6affe2728e3d02a4b36a3cc26e60bb3f97be079a33f56cb9b6cea3cab88748a"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "FNF",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:54:25.920363+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "FNF",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "FNF is a steady, well-regarded title insurer that pays a 4.75% dividend. At 19.4 times earnings the market treats it as fairly priced to modestly attractive, and the 48.9% free-cash-flow yield looks like a bargain.",
+        "non_consensus_view": "I distrust that free-cash-flow yield. A figure that large for an insurer most likely reflects the timing of float and premium cash flows, not earnings power. The earnings yield of 5.16% is the number I trust, and it sits barely above the 5.0% line I use at a Neutral posture. This is a fair price, not a gift.",
+        "why_consensus_might_be_wrong": "Anyone who capitalizes that cash-flow yield is extrapolating a figure I cannot verify. Title insurance is cyclical and moves with transaction volume and credit conditions. Earnings that look normal at 19.4 times could prove to be mid-to-peak earnings. The consensus may also be too relaxed about the cycle. In the cross-section I measure, 45% of companies have negative net income, and that argues against complacency."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Benign cycle: earnings hold, the dividend is paid, and the multiple stays roughly where it is",
+            "probability_pct": 50.0,
+            "return_pct": 7.0
+          },
+          {
+            "scenario": "Favorable: transaction activity recovers and the multiple expands",
+            "probability_pct": 20.0,
+            "return_pct": 18.0
+          },
+          {
+            "scenario": "Adverse: credit and real-estate activity weaken, earnings fall and the multiple compresses",
+            "probability_pct": 30.0,
+            "return_pct": -15.0
+          }
+        ],
+        "expected_return_pct": 2.6
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "I do not know the path of real-estate transaction volume or interest rates, and my thesis does not depend on either.",
+          "The 48.87% free-cash-flow yield is not reliable for an insurer, so I give it no weight.",
+          "Book equity, full-year profitability and the debt composition are not in this snapshot. I could not check for a thesis break beyond the debt-to-equity of 0.59.",
+          "The median market yield is reported as 0.0%, which looks like a data gap. I read the Neutral temperature with that caution.",
+          "The earnings yield of 5.16% is my valuation anchor, and it is only marginally above my Neutral floor of 5.0%."
+        ],
+        "thesis_robust_to_multiple_futures": true
+      },
+      "confidence": 0.45,
+      "thesis_en": "Before I look at the security, I look at the pendulum. The market temperature reads Neutral, neither euphoric nor fearful, so I stay selective and don't force anything. I own FNF at an entry of 44.16, now 42.865, down 2.93% after 20 days. A price decline is not a reason to sell. At a 5.16% earnings yield, just above my 5.0% line, and with debt-to-equity of 0.59, I am being paid fairly but not generously. I'll keep the position, set my first trim near fair value, and ignore the free-cash-flow yield I can't trust. As I've written, you can't predict, but you can prepare.",
+      "thesis_he": "\u05dc\u05e4\u05e0\u05d9 \u05e9\u05d0\u05e0\u05d9 \u05de\u05e1\u05ea\u05db\u05dc \u05e2\u05dc \u05d4\u05e0\u05d9\u05d9\u05e8 \u05e2\u05e6\u05de\u05d5, \u05d0\u05e0\u05d9 \u05de\u05e1\u05ea\u05db\u05dc \u05e2\u05dc \u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea. \u05d8\u05de\u05e4\u05e8\u05d8\u05d5\u05e8\u05ea \u05d4\u05e9\u05d5\u05e7 \u05d4\u05d9\u05d0 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9\u05ea, \u05dc\u05d0 \u05d0\u05d5\u05e4\u05d5\u05e8\u05d9\u05d4 \u05d5\u05dc\u05d0 \u05e4\u05d7\u05d3, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05e0\u05e9\u05d0\u05e8 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9 \u05d5\u05dc\u05d0 \u05de\u05db\u05e8\u05d9\u05d7 \u05db\u05dc\u05d5\u05dd. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1-FNF \u05d1\u05de\u05d7\u05d9\u05e8 \u05db\u05e0\u05d9\u05e1\u05d4 \u05e9\u05dc 44.16, \u05db\u05e2\u05ea 42.865, \u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05dc 2.93% \u05d0\u05d7\u05e8\u05d9 20 \u05d9\u05d5\u05dd. \u05d9\u05e8\u05d9\u05d3\u05ea \u05de\u05d7\u05d9\u05e8 \u05d0\u05d9\u05e0\u05e0\u05d4 \u05e1\u05d9\u05d1\u05d4 \u05dc\u05de\u05db\u05d5\u05e8. \u05d1\u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 5.16%, \u05de\u05e2\u05d8 \u05de\u05e2\u05dc \u05d4\u05e8\u05e3 \u05e9\u05dc\u05d9 \u05e9\u05dc 5.0%, \u05d5\u05e2\u05dd \u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e9\u05dc 0.59, \u05d0\u05e0\u05d9 \u05de\u05e7\u05d1\u05dc \u05ea\u05de\u05d5\u05e8\u05d4 \u05d4\u05d5\u05d2\u05e0\u05ea \u05d0\u05d1\u05dc \u05dc\u05d0 \u05e0\u05d3\u05d9\u05d1\u05d4. \u05d0\u05e0\u05d9 \u05de\u05de\u05e9\u05d9\u05da \u05dc\u05d4\u05d7\u05d6\u05d9\u05e7, \u05e7\u05d5\u05d1\u05e2 \u05d0\u05ea \u05d4\u05d4\u05e7\u05d8\u05e0\u05d4 \u05d4\u05e8\u05d0\u05e9\u05d5\u05e0\u05d4 \u05e1\u05d1\u05d9\u05d1 \u05d4\u05e9\u05d5\u05d5\u05d9 \u05d4\u05d4\u05d5\u05d2\u05df, \u05d5\u05de\u05ea\u05e2\u05dc\u05dd \u05de\u05ea\u05e9\u05d5\u05d0\u05ea \u05ea\u05d6\u05e8\u05d9\u05dd \u05d4\u05de\u05d6\u05d5\u05de\u05e0\u05d9\u05dd \u05d4\u05d7\u05d5\u05e4\u05e9\u05d9 \u05e9\u05d0\u05d9\u05e0\u05d9 \u05e1\u05d5\u05de\u05da \u05e2\u05dc\u05d9\u05d4. \u05db\u05e4\u05d9 \u05e9\u05db\u05ea\u05d1\u05ea\u05d9, \u05d0\u05d9 \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d7\u05d6\u05d5\u05ea, \u05d0\u05d1\u05dc \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d4\u05ea\u05db\u05d5\u05e0\u05df.",
+      "criteria_passed": [
+        "Earnings yield 5.16%, above the 5.0% Neutral-posture floor",
+        "Debt-to-equity 0.59, below the 1.0 gate",
+        "Dividend yield 4.75%",
+        "Market temperature Neutral, no hot-cycle trigger for a full exit"
+      ],
+      "criteria_failed": [
+        "Margin of safety is thin: the earnings yield is only just above the 5.0% floor",
+        "Book equity and full-year profit are not in the snapshot, so the thesis-break checks could not be fully performed",
+        "The 48.87% free-cash-flow yield is not credible for an insurer and was given no weight"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 24,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [
+          44.0,
+          46.0
+        ],
+        "full_exit_price": 50.0,
+        "reverse_trigger_price": 36.0
+      },
+      "marks_quote_relevant": "You can't predict. You can prepare."
+    },
+    "input_tokens": 570,
+    "output_tokens": 2645,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1159,
+    "prompt_sha256": "dfe8e3ec6b82204347174d1bff683af91848fe2d1cb41ac462a79d2e3ccb1883"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "RIGL",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:54:27.422655+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "RIGL",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "A trailing P/E of 1.96 and a 51.1% earnings yield look absurdly cheap. The first-level conclusion is that this is a bargain, and the 22.85% drawdown since October is an invitation to buy more.",
+        "non_consensus_view": "A multiple that low is usually the market telling me the earnings are not what they seem. The free cash flow yield is 10.5%, far below the 51.1% earnings yield, so reported profit is not converting into cash at anything like the same rate. I keep the shares because the balance sheet is light (debt-to-equity 0.10) and cash generation is positive. I do not add, because I cannot yet show the earnings are durable.",
+        "why_consensus_might_be_wrong": "The bulls may be capitalizing a peak or one-time earnings figure at a normal multiple. The bears may be ignoring real cash flow and a clean balance sheet. The gap between the two yields is exactly where the disagreement lives, and the snapshot does not tell me which side is right."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings prove largely durable and the market re-rates the shares toward the earnings power",
+            "probability_pct": 25.0,
+            "return_pct": 50.0
+          },
+          {
+            "scenario": "Earnings partly one-time; cash flow of roughly the reported FCF yield supports the price, and the shares drift sideways",
+            "probability_pct": 45.0,
+            "return_pct": 5.0
+          },
+          {
+            "scenario": "Earnings prove non-recurring and the market keeps de-rating; the low P/E was a trap",
+            "probability_pct": 30.0,
+            "return_pct": -35.0
+          }
+        ],
+        "expected_return_pct": 4.25
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "I am assuming the 1.96 P/E reflects some non-recurring or unsustainable earnings, but the snapshot does not say why it is so low.",
+          "Revenue, cash balance, book equity, current ratio and the product or pipeline outlook are not in this snapshot, so I could not check them.",
+          "I am assuming the market backdrop stays near neutral; I do not forecast the macro path.",
+          "I do not know whether the post-entry decline reflects new information or just sentiment."
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.35,
+      "thesis_en": "I start with the pendulum. The snapshot's market temperature reads Neutral, with a median P/E of about 20 and 45% of companies reporting negative net income, so this is neither a time to be bold nor a time to hide. I own RIGL, down 22.85% from my entry. A price decline alone is never a reason to sell, because risk is permanent loss, not volatility. The 1.96 P/E and 51.1% earnings yield look too good to believe, and the 10.5% FCF yield suggests earnings are not turning into cash one-for-one. Debt-to-equity of 0.10 limits the downside, so I hold, but I will not average down until I can see what is driving those earnings. Some checks I could not perform, including book equity and revenue, so my conviction stays low.",
+      "thesis_he": "\u05d0\u05e0\u05d9 \u05de\u05ea\u05d7\u05d9\u05dc \u05de\u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea. \u05d8\u05de\u05e4\u05e8\u05d8\u05d5\u05e8\u05ea \u05d4\u05e9\u05d5\u05e7 \u05d1\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u05d4\u05d9\u05d0 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9\u05ea: \u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05e9\u05dc \u05db-20, \u05d5-45% \u05de\u05d4\u05d7\u05d1\u05e8\u05d5\u05ea \u05de\u05d3\u05d5\u05d5\u05d7\u05d5\u05ea \u05e2\u05dc \u05d4\u05e4\u05e1\u05d3 \u05e0\u05e7\u05d9. \u05d6\u05d4 \u05dc\u05d0 \u05d4\u05d6\u05de\u05df \u05dc\u05d4\u05d9\u05d5\u05ea \u05e0\u05d5\u05e2\u05d6, \u05d5\u05d2\u05dd \u05dc\u05d0 \u05d4\u05d6\u05de\u05df \u05dc\u05d4\u05ea\u05d7\u05d1\u05d0. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1\u05de\u05e0\u05d9\u05d9\u05ea RIGL, \u05d5\u05d4\u05d9\u05d0 \u05e0\u05de\u05e6\u05d0\u05ea 22.85% \u05de\u05ea\u05d7\u05ea \u05dc\u05de\u05d7\u05d9\u05e8 \u05d4\u05db\u05e0\u05d9\u05e1\u05d4 \u05e9\u05dc\u05d9. \u05d9\u05e8\u05d9\u05d3\u05ea \u05de\u05d7\u05d9\u05e8 \u05db\u05e9\u05dc\u05e2\u05e6\u05de\u05d4 \u05d0\u05d9\u05e0\u05d4 \u05e1\u05d9\u05d1\u05d4 \u05dc\u05de\u05db\u05d5\u05e8, \u05db\u05d9 \u05e1\u05d9\u05db\u05d5\u05df \u05d4\u05d5\u05d0 \u05d4\u05e4\u05e1\u05d3 \u05e7\u05d1\u05d5\u05e2 \u05e9\u05dc \u05d4\u05d5\u05df \u05d5\u05dc\u05d0 \u05ea\u05e0\u05d5\u05d3\u05ea\u05d9\u05d5\u05ea. \u05de\u05db\u05e4\u05d9\u05dc 1.96 \u05d5\u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 51.1% \u05e0\u05e8\u05d0\u05d9\u05dd \u05d8\u05d5\u05d1\u05d9\u05dd \u05de\u05db\u05d3\u05d9 \u05dc\u05d4\u05d9\u05d5\u05ea \u05d0\u05de\u05d9\u05ea\u05d9\u05d9\u05dd, \u05d5\u05ea\u05e9\u05d5\u05d0\u05ea \u05ea\u05d6\u05e8\u05d9\u05dd \u05d4\u05de\u05d6\u05d5\u05de\u05e0\u05d9\u05dd \u05d4\u05d7\u05d5\u05e4\u05e9\u05d9 \u05e9\u05dc 10.5% \u05de\u05e8\u05de\u05d6\u05ea \u05e9\u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d0\u05d9\u05e0\u05dd \u05d4\u05d5\u05e4\u05db\u05d9\u05dd \u05dc\u05de\u05d6\u05d5\u05de\u05df \u05d0\u05d7\u05d3 \u05dc\u05d0\u05d7\u05d3. \u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e9\u05dc 0.10 \u05de\u05d2\u05d1\u05d9\u05dc \u05d0\u05ea \u05d4\u05e6\u05d3 \u05d4\u05e9\u05dc\u05d9\u05dc\u05d9, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7, \u05d0\u05d1\u05dc \u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3 \u05e2\u05d3 \u05e9\u05d0\u05d1\u05d9\u05df \u05de\u05d4 \u05de\u05e0\u05d9\u05e2 \u05d0\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d4\u05d0\u05dc\u05d4. \u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05de\u05e1\u05d5\u05d9\u05de\u05d5\u05ea, \u05db\u05de\u05d5 \u05d4\u05d4\u05d5\u05df \u05d4\u05e2\u05e6\u05de\u05d9 \u05d5\u05d4\u05d4\u05db\u05e0\u05e1\u05d5\u05ea, \u05dc\u05d0 \u05d9\u05db\u05d5\u05dc\u05ea\u05d9 \u05dc\u05d1\u05e6\u05e2, \u05d5\u05dc\u05db\u05df \u05e8\u05de\u05ea \u05d4\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e9\u05dc\u05d9 \u05e0\u05de\u05d5\u05db\u05d4.",
+      "criteria_passed": [
+        "Debt-to-equity 0.10, well inside the 1.0 gate",
+        "Positive earnings (P/E 1.96) and positive free cash flow (FCF yield 10.48%)",
+        "No thesis-break trigger visible in the available data",
+        "Market temperature Neutral, so no hot-cycle trim trigger"
+      ],
+      "criteria_failed": [
+        "Earnings durability not verified: 51.13% earnings yield versus 10.48% FCF yield",
+        "Book equity, revenue, cash and current ratio not reported in the snapshot, so those checks were not performed",
+        "Margin of safety cannot be confirmed from the data given, so no basis to add"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 18,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "You can't predict. You can prepare."
+    },
+    "input_tokens": 569,
+    "output_tokens": 3009,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1153,
+    "prompt_sha256": "3dc18b2a57c1ee94ff09a4739e3f8b32164600606b729326b100a8735092dec3"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "GOLD",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:54:28.389029+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "GOLD",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "The market is mixed and the pendulum is not at an extreme. The snapshot's quant temperature score is -1.0 with a Neutral posture, and the median P/E across the universe is 20.0. A name at 12.47x earnings with almost no debt looks like a fine, unexciting holding to most people.",
+        "non_consensus_view": "The edge is not in calling a cycle turn. It is in owning something priced below what the cycle's average price implies, with a balance sheet that does not need the capital markets. I am long and content to be patient. I will not add aggressively in a neutral market, and I will not sell something that is neither expensive nor broken.",
+        "why_consensus_might_be_wrong": "The earnings behind the low multiple may be at a cyclical peak, in which case 12.47x flatters the name. The snapshot does not describe the business or the source of its earnings. Cheap on trailing earnings can be a trap, so I will not mistake low for safe."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings hold and the multiple stays near current levels; return is earnings-driven drift plus the 2.05% dividend yield (judgmental estimate)",
+            "probability_pct": 45.0,
+            "return_pct": 10.0
+          },
+          {
+            "scenario": "Earnings hold and the multiple re-rates toward the market median P/E of about 20 (judgmental estimate)",
+            "probability_pct": 20.0,
+            "return_pct": 30.0
+          },
+          {
+            "scenario": "Earnings fall and the multiple compresses (judgmental estimate)",
+            "probability_pct": 30.0,
+            "return_pct": -15.0
+          },
+          {
+            "scenario": "Thesis break: losses, or balance sheet deterioration not visible in this snapshot (judgmental estimate)",
+            "probability_pct": 5.0,
+            "return_pct": -40.0
+          }
+        ],
+        "expected_return_pct": 4.0
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "The 12.47x P/E reflects sustainable earnings, not peak cyclical earnings; I cannot verify this from the snapshot.",
+          "The snapshot's FCF yield of 110.23% is implausible against the 8.02% earnings yield, so I treat it as a probable data anomaly and give it no weight.",
+          "Book equity and full-year profit or loss are not reported in the snapshot, so I cannot check two of the thesis-break tests.",
+          "Debt-to-equity of 0.00023 is taken as reported. The snapshot does not say whether any debt is untagged.",
+          "Credit conditions (spreads, issuance, lender standards) are not in the snapshot, so my cycle read rests only on equity-based temperature indicators.",
+          "The snapshot does not describe what the business does or what drives its earnings."
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.45,
+      "thesis_en": "Before I look at the security, I look at the pendulum. The quant temperature reads Neutral, with a score of -1.0 and a median P/E of 20.0. That is neither a time to be aggressive nor a time to hide in cash. We own this name, and it is up 0.41% over 34 days from an entry of 37.495. It trades at 12.47x earnings, an 8.02% earnings yield, against a 5.0% floor I would demand in a Neutral market. D/E is essentially nil at 0.00023 and the dividend yield is 2.05%, so nothing here forces me to sell. But I do not know what drives the earnings, I cannot see book equity or the full-year result, and the 110% FCF yield looks like bad data, so my conviction is moderate and I will hold rather than add. You can't predict, but you can prepare, and keeping a debt-free holding bought below the market's multiple is reasonable preparation.",
+      "thesis_he": "\u05dc\u05e4\u05e0\u05d9 \u05e9\u05d0\u05e0\u05d9 \u05de\u05e1\u05ea\u05db\u05dc \u05e2\u05dc \u05d4\u05e0\u05d9\u05d9\u05e8 \u05e2\u05e6\u05de\u05d5, \u05d0\u05e0\u05d9 \u05d1\u05d5\u05d3\u05e7 \u05d0\u05d9\u05e4\u05d4 \u05e0\u05de\u05e6\u05d0 \u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea. \u05de\u05d3\u05d3 \u05d4\u05d8\u05de\u05e4\u05e8\u05d8\u05d5\u05e8\u05d4 \u05d4\u05db\u05de\u05d5\u05ea\u05d9 \u05de\u05e8\u05d0\u05d4 Neutral, \u05e2\u05dd \u05e6\u05d9\u05d5\u05df \u05e9\u05dc -1.0 \u05d5\u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05e9\u05dc 20.0. \u05d6\u05d4 \u05dc\u05d0 \u05d6\u05de\u05df \u05dc\u05d4\u05d9\u05d5\u05ea \u05d0\u05d2\u05e8\u05e1\u05d9\u05d1\u05d9, \u05d5\u05d2\u05dd \u05dc\u05d0 \u05d6\u05de\u05df \u05dc\u05d4\u05ea\u05d7\u05d1\u05d0 \u05d1\u05de\u05d6\u05d5\u05de\u05df. \u05d0\u05e0\u05d7\u05e0\u05d5 \u05de\u05d7\u05d6\u05d9\u05e7\u05d9\u05dd \u05d1\u05de\u05e0\u05d9\u05d4 \u05d4\u05d6\u05d5, \u05d5\u05d4\u05d9\u05d0 \u05e2\u05dc\u05ea\u05d4 0.41% \u05d1-34 \u05d9\u05de\u05d9\u05dd \u05de\u05de\u05d7\u05d9\u05e8 \u05db\u05e0\u05d9\u05e1\u05d4 \u05e9\u05dc 37.495. \u05d4\u05d9\u05d0 \u05e0\u05e1\u05d7\u05e8\u05ea \u05d1-12.47 \u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7, \u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 8.02%, \u05de\u05d5\u05dc \u05e8\u05e3 \u05e9\u05dc 5.0% \u05e9\u05d4\u05d9\u05d9\u05ea\u05d9 \u05d3\u05d5\u05e8\u05e9 \u05d1\u05e9\u05d5\u05e7 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9. \u05d9\u05d7\u05e1 \u05d4\u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05db\u05de\u05e2\u05d8 \u05d0\u05e4\u05e1\u05d9, 0.00023, \u05d5\u05ea\u05e9\u05d5\u05d0\u05ea \u05d4\u05d3\u05d9\u05d1\u05d9\u05d3\u05e0\u05d3 2.05%, \u05d5\u05dc\u05db\u05df \u05d0\u05d9\u05df \u05db\u05d0\u05df \u05d3\u05d1\u05e8 \u05e9\u05de\u05db\u05e8\u05d9\u05d7 \u05d0\u05d5\u05ea\u05d9 \u05dc\u05de\u05db\u05d5\u05e8. \u05d0\u05d1\u05dc \u05d0\u05e0\u05d9 \u05dc\u05d0 \u05d9\u05d5\u05d3\u05e2 \u05de\u05d4 \u05de\u05e0\u05d9\u05e2 \u05d0\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd, \u05d0\u05e0\u05d9 \u05dc\u05d0 \u05e8\u05d5\u05d0\u05d4 \u05d0\u05ea \u05d4\u05d4\u05d5\u05df \u05d4\u05e2\u05e6\u05de\u05d9 \u05d4\u05d7\u05e9\u05d1\u05d5\u05e0\u05d0\u05d9 \u05d0\u05d5 \u05d0\u05ea \u05ea\u05d5\u05e6\u05d0\u05ea \u05d4\u05e9\u05e0\u05d4 \u05d4\u05de\u05dc\u05d0\u05d4, \u05d5\u05ea\u05e9\u05d5\u05d0\u05ea \u05d4-FCF \u05e9\u05dc 110% \u05e0\u05e8\u05d0\u05d9\u05ea \u05db\u05de\u05d5 \u05e0\u05ea\u05d5\u05df \u05e9\u05d2\u05d5\u05d9. \u05dc\u05db\u05df \u05d4\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e9\u05dc\u05d9 \u05d1\u05d9\u05e0\u05d5\u05e0\u05d9, \u05d5\u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d5\u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3. \u05d0\u05d9 \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d7\u05d6\u05d5\u05ea, \u05d0\u05d1\u05dc \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d4\u05ea\u05db\u05d5\u05e0\u05df, \u05d5\u05e9\u05de\u05d9\u05e8\u05d4 \u05e2\u05dc \u05d0\u05d7\u05d6\u05e7\u05d4 \u05dc\u05dc\u05d0 \u05d7\u05d5\u05d1 \u05e9\u05e0\u05e7\u05e0\u05ea\u05d4 \u05de\u05ea\u05d7\u05ea \u05dc\u05de\u05db\u05e4\u05d9\u05dc \u05d4\u05e9\u05d5\u05e7 \u05d4\u05d9\u05d0 \u05d4\u05db\u05e0\u05d4 \u05e1\u05d1\u05d9\u05e8\u05d4.",
+      "criteria_passed": [
+        "Earnings yield 8.02% is above the 5.0% Neutral-posture floor (P/E 12.47)",
+        "Debt-to-equity 0.00023, far below the 1.0 gate",
+        "Dividend yield 2.05%",
+        "Position is not at or near fair value, so no trim trigger applies",
+        "Market temperature is Neutral, not Hot, so cycle trim trigger 1 does not apply"
+      ],
+      "criteria_failed": [
+        "Book equity not reported in snapshot; thesis-break check could not be performed",
+        "Full-year profit or loss not reported; thesis-break check could not be performed",
+        "FCF yield of 110.23% looks anomalous and is unusable",
+        "Business description and credit-cycle indicators absent; cycle read is incomplete"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 24,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [
+          48.3,
+          60.4
+        ],
+        "full_exit_price": 60.4,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "You can't predict. You can prepare."
+    },
+    "input_tokens": 574,
+    "output_tokens": 3446,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1167,
+    "prompt_sha256": "ceaf89b012e006aa2e8cb21401c1fdd308005489f84668db340b50662306465b"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "YELP",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:54:44.159855+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "YELP",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "The market treats Yelp as a mature, ex-growth local advertising platform threatened by AI search and big-platform competition. The shares have fallen about 12% below my entry, and that is read as confirmation of the pessimism.",
+        "non_consensus_view": "At a P/E of about 7.9, an earnings yield of about 12.6% and an FCF yield of about 33.4%, the price already discounts a lot of deterioration. Debt to equity of about 0.11 means the balance sheet does not depend on the credit cycle. I hold it because the price is the margin of safety, not because I think the business is exciting.",
+        "why_consensus_might_be_wrong": "Pessimism about a mature business tends to be extrapolated too far. If earnings merely stay flat rather than decay, the multiple gives a large cushion. I cannot rule out that the consensus is right about structural disruption, which is why I am not adding."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings roughly stable; multiple stays low, cash is returned or accumulated, and the market re-rates modestly",
+            "probability_pct": 45.0,
+            "return_pct": 25.0
+          },
+          {
+            "scenario": "Slow erosion from competition and AI disintermediation; the low multiple persists or compresses further",
+            "probability_pct": 35.0,
+            "return_pct": -10.0
+          },
+          {
+            "scenario": "Sharp structural impairment of the earnings base",
+            "probability_pct": 20.0,
+            "return_pct": -35.0
+          }
+        ],
+        "expected_return_pct": 0.75
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "Reported earnings and free cash flow are representative and not flattered by one-offs; I have not verified their quality beyond the snapshot ratios",
+          "Revenue trends, competitive position and the AI search threat are not in the snapshot, so I cannot judge them",
+          "Share-based compensation, buybacks and capital allocation are not reported here",
+          "The market is Neutral, so I do not need to predict a macro turn"
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.4,
+      "thesis_en": "Before the security, the pendulum: the quant temperature reads Neutral, with median P/E near 20.0 and median debt to equity near 0.36, and about 45% of companies reporting negative net income. That is neither euphoria nor panic, so I stay selective. I own Yelp, down about 12.4% after 51 days, and a price decline alone is not a reason to sell. At a P/E near 7.9 and an FCF yield near 33%, with debt to equity near 0.11, the price embeds real pessimism and the balance sheet does not rely on credit markets. But the expected return across my scenarios is only marginally positive and I cannot verify revenue trends or earnings quality from this snapshot, so I will hold rather than add. Cheap is not the same as safe.",
+      "thesis_he": "\u05dc\u05e4\u05e0\u05d9 \u05d4\u05e0\u05d9\u05d9\u05e8 \u05e2\u05e6\u05de\u05d5, \u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea: \u05de\u05d3\u05d3 \u05d4\u05d8\u05de\u05e4\u05e8\u05d8\u05d5\u05e8\u05d4 \u05de\u05e8\u05d0\u05d4 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9, \u05e2\u05dd P/E \u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05e1\u05d1\u05d9\u05d1 20.0, \u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05e1\u05d1\u05d9\u05d1 0.36 \u05d5\u05db-45% \u05de\u05d4\u05d7\u05d1\u05e8\u05d5\u05ea \u05e2\u05dd \u05d4\u05e4\u05e1\u05d3 \u05e0\u05e7\u05d9. \u05d6\u05d5 \u05dc\u05d0 \u05d0\u05d5\u05e4\u05d5\u05e8\u05d9\u05d4 \u05d5\u05dc\u05d0 \u05e4\u05d0\u05e0\u05d9\u05e7\u05d4, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05e0\u05e9\u05d0\u05e8 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1-Yelp, \u05d0\u05d7\u05e8\u05d9 \u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05dc \u05db-12.4% \u05d1-51 \u05d9\u05de\u05d9\u05dd, \u05d5\u05d9\u05e8\u05d9\u05d3\u05ea \u05de\u05d7\u05d9\u05e8 \u05db\u05e9\u05dc\u05e2\u05e6\u05de\u05d4 \u05d0\u05d9\u05e0\u05d4 \u05e1\u05d9\u05d1\u05d4 \u05dc\u05de\u05db\u05d5\u05e8. \u05d1-P/E \u05e9\u05dc \u05db-7.9, \u05ea\u05e9\u05d5\u05d0\u05ea FCF \u05e9\u05dc \u05db-33% \u05d5\u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e9\u05dc \u05db-0.11, \u05d4\u05de\u05d7\u05d9\u05e8 \u05db\u05d1\u05e8 \u05de\u05d2\u05dc\u05dd \u05e4\u05e1\u05d9\u05de\u05d9\u05d5\u05ea \u05d0\u05de\u05d9\u05ea\u05d9\u05ea \u05d5\u05d4\u05de\u05d0\u05d6\u05df \u05d0\u05d9\u05e0\u05d5 \u05ea\u05dc\u05d5\u05d9 \u05d1\u05e9\u05d5\u05e7\u05d9 \u05d4\u05d0\u05e9\u05e8\u05d0\u05d9. \u05d0\u05d1\u05dc \u05d4\u05ea\u05e9\u05d5\u05d0\u05d4 \u05d4\u05e6\u05e4\u05d5\u05d9\u05d4 \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9\u05d9\u05dd \u05e9\u05dc\u05d9 \u05d7\u05d9\u05d5\u05d1\u05d9\u05ea \u05e8\u05e7 \u05d1\u05e7\u05d5\u05e9\u05d9, \u05d5\u05d0\u05e0\u05d9 \u05dc\u05d0 \u05d9\u05db\u05d5\u05dc \u05dc\u05d0\u05de\u05ea \u05de\u05d2\u05de\u05d5\u05ea \u05d4\u05db\u05e0\u05e1\u05d5\u05ea \u05d0\u05d5 \u05d0\u05d9\u05db\u05d5\u05ea \u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05de\u05d4\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u05e9\u05d1\u05d9\u05d3\u05d9, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d5\u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3. \u05d6\u05d5\u05dc \u05d0\u05d9\u05e0\u05d5 \u05d0\u05d5\u05ea\u05d5 \u05d3\u05d1\u05e8 \u05db\u05de\u05d5 \u05d1\u05d8\u05d5\u05d7.",
+      "criteria_passed": [
+        "Debt to equity about 0.11, a conservative balance sheet",
+        "Earnings yield about 12.6% is far above the Neutral posture floor of 5.0%",
+        "P/E about 7.9 and FCF yield about 33.4% provide a valuation cushion",
+        "Market temperature Neutral, so no hot-cycle trim trigger",
+        "No thesis-break signal visible in the snapshot"
+      ],
+      "criteria_failed": [
+        "Revenue trend and competitive position cannot be checked from this snapshot",
+        "Earnings quality and sustainability of FCF cannot be verified",
+        "Thesis is not robust to a structural-disruption future",
+        "Risk-adjusted expected return is only marginally positive, so no case for adding"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 18,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "Success in investing is not a function of what you buy. It's a function of what you pay."
+    },
+    "input_tokens": 566,
+    "output_tokens": 1781,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1149,
+    "prompt_sha256": "1433cd1cc79df16b2da8644bc0224b907c461d9cb8a41684951bdfa6dc96deed"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "KSS",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:54:50.255203+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "KSS",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "The market treats KSS as a low-multiple, challenged retailer. A P/E of 9.2 is cheap because the earnings are seen as fragile and likely to shrink.",
+        "non_consensus_view": "At an earnings yield of 10.9% against a Neutral-posture screen floor of 5.0%, the price already assumes a lot of deterioration. Leverage is modest, with debt-to-equity of 0.30 against a median of 0.36. A business that merely stays mediocre could be rewarded, and the 2.3% dividend yield pays me while I wait.",
+        "why_consensus_might_be_wrong": "Pessimism about a stock this cheap is often extrapolation. The pendulum on out-of-favor retail may have swung further than the facts warrant. But the consensus may also be right: low multiples are often earned, and cheap is not the same as safe. I cannot tell from this snapshot which it is."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings stabilize and the multiple re-rates modestly toward the market median",
+            "probability_pct": 25.0,
+            "return_pct": 35.0
+          },
+          {
+            "scenario": "Muddle through: flat-ish earnings, dividend and earnings yield carry the return",
+            "probability_pct": 45.0,
+            "return_pct": 10.0
+          },
+          {
+            "scenario": "Earnings erode further and the low multiple proves to be a value trap",
+            "probability_pct": 30.0,
+            "return_pct": -30.0
+          }
+        ],
+        "expected_return_pct": 4.25
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "Reported earnings are a fair guide to future earnings. The snapshot gives no revenue trend, margin trend or net income history.",
+          "The FCF yield of 41.5% is not reliable. It looks too high to be repeatable, perhaps from working-capital or one-off effects, so I put no weight on it.",
+          "Debt-to-equity of 0.30 captures the real leverage. Whether lease obligations are included is not stated.",
+          "Book equity is positive and the last full year was not a loss. Neither is reported in this snapshot, so I could not check either.",
+          "The Neutral market read (score -1.0) is a fair read of the cycle. It rests on a median P/E of 20.0, and 45% of companies with negative net income pulled the score colder."
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.5,
+      "thesis_en": "I start with the pendulum. The quant read is Neutral: a median P/E of 20.0, balanced against a high share of companies with negative earnings. That is no reason for euphoria and no reason for panic, so the posture is Selective. I own KSS, and the position is up 12.32% over 78 days. At a P/E of 9.2 and an earnings yield of 10.9%, it sits well inside the zone where I keep a holding, not one where I trim it. But I cannot verify book equity, last year's profitability or the real leverage, and the 41.5% FCF yield looks too good to trust. So I hold the position at a modest size and do not add. As I wrote, 'You can't predict. You can prepare.'",
+      "thesis_he": "\u05d0\u05e0\u05d9 \u05de\u05ea\u05d7\u05d9\u05dc \u05de\u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea. \u05d4\u05e7\u05e8\u05d9\u05d0\u05d4 \u05d4\u05db\u05de\u05d5\u05ea\u05d9\u05ea \u05d4\u05d9\u05d0 \u05e0\u05d9\u05d9\u05d8\u05e8\u05dc\u05d9\u05ea: \u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05e9\u05dc 20.0, \u05de\u05d5\u05dc \u05e9\u05d9\u05e2\u05d5\u05e8 \u05d2\u05d1\u05d5\u05d4 \u05e9\u05dc \u05d7\u05d1\u05e8\u05d5\u05ea \u05e2\u05dd \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc\u05d9\u05dc\u05d9. \u05d0\u05d9\u05df \u05db\u05d0\u05df \u05e1\u05d9\u05d1\u05d4 \u05dc\u05d0\u05d5\u05e4\u05d5\u05e8\u05d9\u05d4 \u05d5\u05d0\u05d9\u05df \u05e1\u05d9\u05d1\u05d4 \u05dc\u05e4\u05d0\u05e0\u05d9\u05e7\u05d4, \u05d5\u05dc\u05db\u05df \u05d4\u05d2\u05d9\u05e9\u05d4 \u05d4\u05d9\u05d0 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9\u05ea. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1-KSS, \u05d5\u05d4\u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4 \u05d1\u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 12.32% \u05d0\u05d7\u05e8\u05d9 78 \u05d9\u05de\u05d9\u05dd. \u05d1\u05de\u05db\u05e4\u05d9\u05dc \u05e9\u05dc 9.2 \u05d5\u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 10.9% \u05d4\u05d9\u05d0 \u05e2\u05d3\u05d9\u05d9\u05df \u05d1\u05d0\u05d6\u05d5\u05e8 \u05e9\u05d1\u05d5 \u05de\u05d7\u05d6\u05d9\u05e7\u05d9\u05dd \u05d5\u05dc\u05d0 \u05de\u05e7\u05e6\u05e6\u05d9\u05dd. \u05d0\u05d1\u05dc \u05d0\u05e0\u05d9 \u05dc\u05d0 \u05d9\u05db\u05d5\u05dc \u05dc\u05d5\u05d5\u05d3\u05d0 \u05d4\u05d5\u05df \u05e2\u05e6\u05de\u05d9 \u05d7\u05d9\u05d5\u05d1\u05d9, \u05e8\u05d5\u05d5\u05d7\u05d9\u05d5\u05ea \u05d1\u05e9\u05e0\u05d4 \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d4 \u05d0\u05d5 \u05de\u05d9\u05e0\u05d5\u05e3 \u05d0\u05de\u05d9\u05ea\u05d9, \u05d5\u05ea\u05e9\u05d5\u05d0\u05ea \u05ea\u05d6\u05e8\u05d9\u05dd \u05e9\u05dc 41.5% \u05e0\u05e8\u05d0\u05d9\u05ea \u05d8\u05d5\u05d1\u05d4 \u05de\u05db\u05d3\u05d9 \u05dc\u05d4\u05d0\u05de\u05d9\u05df \u05dc\u05d4. \u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05de\u05de\u05e9\u05d9\u05da \u05dc\u05d4\u05d7\u05d6\u05d9\u05e7 \u05d1\u05d2\u05d5\u05d3\u05dc \u05e6\u05e0\u05d5\u05e2 \u05d5\u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3. \u05db\u05e4\u05d9 \u05e9\u05db\u05ea\u05d1\u05ea\u05d9: 'You can't predict. You can prepare.'",
+      "criteria_passed": [
+        "P/E of 9.2, well below the market median of 20.0",
+        "Earnings yield of 10.9%, above the 5.0% Neutral-posture screen floor",
+        "Debt-to-equity of 0.30, below the 1.0 gate and below the median of 0.36",
+        "Dividend yield of 2.3% pays while waiting",
+        "Market temperature is Neutral, so no hot-cycle trim trigger applies"
+      ],
+      "criteria_failed": [
+        "Book equity sign is not reported in the snapshot, so I could not check it",
+        "Full-year profit or loss is not reported, so I could not check it",
+        "FCF yield of 41.5% is implausibly high and not usable as evidence of margin of safety",
+        "Revenue trend, interest coverage and lease obligations are not in the snapshot, so I could not check them"
+      ],
+      "position_size_pct": 3.5,
+      "expected_holding_period_months": 18,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [
+          27.0,
+          32.0
+        ],
+        "full_exit_price": null,
+        "reverse_trigger_price": 17.5
+      },
+      "marks_quote_relevant": "Rule number one: most things will prove to be cyclical. Rule number two: some of the greatest opportunities for gain and loss come when other people forget rule number one."
+    },
+    "input_tokens": 571,
+    "output_tokens": 3053,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1163,
+    "prompt_sha256": "5633c062bf36c4385f484dc0a00e3c73a6824c0cdecf6ef902ea006003e41670"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "CASH",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:54:51.589597+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "CASH",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "The 18.55% drop since the November entry says the market sees something it does not like, either a coming earnings decline or a business whose earnings are not durable. At 7.92 times earnings against a market median of 20.02, the price assumes the profits will not last.",
+        "non_consensus_view": "I own this, and I am not going to sell because the price fell. A price decline is never, by itself, a reason to sell. The earnings yield of 12.62% is far above the 5.0% floor I would demand in a neutral market, and debt to equity of 0.45 is well inside my 1.0 limit. If the earnings are even moderately durable, I am being paid well to wait.",
+        "why_consensus_might_be_wrong": "Low multiples often reflect fear that is already in the price. Pessimism of this kind can overshoot, and what is cheap and out of favor often has a better risk profile than what is loved. The consensus may also be right. A low P/E means little if earnings are at a cyclical peak, and I cannot see from this snapshot whether they are."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings prove durable and the multiple re-rates toward the market",
+            "probability_pct": 25.0,
+            "return_pct": 35.0
+          },
+          {
+            "scenario": "Earnings roughly hold, the stock drifts higher and the discount persists",
+            "probability_pct": 45.0,
+            "return_pct": 10.0
+          },
+          {
+            "scenario": "Earnings deteriorate and the low multiple proves justified",
+            "probability_pct": 30.0,
+            "return_pct": -25.0
+          }
+        ],
+        "expected_return_pct": 5.75
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "Current earnings are reasonably representative and not a cyclical peak",
+          "The 39.79% free cash flow yield may be distorted by how cash flow is defined for this business; I do not rely on it",
+          "Book equity and full-year profit are not reported in this snapshot, so I could not check them directly",
+          "I do not know why the price fell 18.55% in 49 days; the snapshot gives no cause",
+          "I make no forecast of the credit cycle or of rates"
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.45,
+      "thesis_en": "Before looking at this name, I look at the pendulum. It is in the middle: the market median P/E is 20.02, and 45% of companies reported negative earnings, which says the environment is neither euphoric nor panicked, so I stay selective. Within that, I own a company at 7.92 times earnings with an earnings yield of 12.62% and debt to equity of 0.45, and I am down 18.55% on it. I have to be honest that I do not know why it fell, and I cannot confirm book equity or full-year profit from this snapshot. A lower price on an intact thesis is not a reason to sell, but neither is it a reason to add before I understand what the market sees. So I hold, keep the position at its current size, and do not let hope or pain make the decision. As I have said before, you can't predict, but you can prepare.",
+      "thesis_he": "\u05dc\u05e4\u05e0\u05d9 \u05e9\u05d0\u05e0\u05d9 \u05de\u05e1\u05ea\u05db\u05dc \u05e2\u05dc \u05d4\u05de\u05e0\u05d9\u05d4, \u05d0\u05e0\u05d9 \u05d1\u05d5\u05d3\u05e7 \u05d0\u05d9\u05e4\u05d4 \u05e0\u05de\u05e6\u05d0 \u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea. \u05d4\u05d9\u05d0 \u05d1\u05d0\u05de\u05e6\u05e2: \u05de\u05db\u05e4\u05d9\u05dc \u05d4\u05e8\u05d5\u05d5\u05d7 \u05d4\u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05d1\u05e9\u05d5\u05e7 \u05d4\u05d5\u05d0 20.02, \u05d5-45% \u05de\u05d4\u05d7\u05d1\u05e8\u05d5\u05ea \u05d3\u05d9\u05d5\u05d5\u05d7\u05d5 \u05e2\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc\u05d9\u05dc\u05d9, \u05db\u05dc\u05d5\u05de\u05e8 \u05dc\u05d0 \u05d0\u05d5\u05e4\u05d5\u05e8\u05d9\u05d4 \u05d5\u05dc\u05d0 \u05e4\u05d0\u05e0\u05d9\u05e7\u05d4, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05e0\u05e9\u05d0\u05e8 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9. \u05d1\u05ea\u05d5\u05da \u05d6\u05d4, \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d7\u05d1\u05e8\u05d4 \u05d1\u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 7.92 \u05e2\u05dd \u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 12.62% \u05d5\u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e9\u05dc 0.45, \u05d5\u05d0\u05e0\u05d9 \u05e0\u05de\u05e6\u05d0 \u05d1-18.55% \u05d4\u05e4\u05e1\u05d3 \u05e2\u05dc\u05d9\u05d4. \u05d0\u05e0\u05d9 \u05d7\u05d9\u05d9\u05d1 \u05dc\u05d4\u05d9\u05d5\u05ea \u05db\u05df: \u05d0\u05e0\u05d9 \u05dc\u05d0 \u05d9\u05d5\u05d3\u05e2 \u05dc\u05de\u05d4 \u05d4\u05d9\u05d0 \u05d9\u05e8\u05d3\u05d4, \u05d5\u05d0\u05e0\u05d9 \u05dc\u05d0 \u05d9\u05db\u05d5\u05dc \u05dc\u05d0\u05de\u05ea \u05de\u05d4\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u05d0\u05ea \u05d4\u05d4\u05d5\u05df \u05d4\u05e2\u05e6\u05de\u05d9 \u05d0\u05d5 \u05d0\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7 \u05d4\u05e9\u05e0\u05ea\u05d9. \u05d9\u05e8\u05d9\u05d3\u05ea \u05de\u05d7\u05d9\u05e8 \u05db\u05e9\u05d4\u05ea\u05d6\u05d4 \u05e9\u05dc\u05de\u05d4 \u05d0\u05d9\u05e0\u05e0\u05d4 \u05e1\u05d9\u05d1\u05d4 \u05dc\u05de\u05db\u05d5\u05e8, \u05d0\u05d1\u05dc \u05d2\u05dd \u05dc\u05d0 \u05e1\u05d9\u05d1\u05d4 \u05dc\u05d4\u05d5\u05e1\u05d9\u05e3 \u05dc\u05e4\u05e0\u05d9 \u05e9\u05d0\u05e0\u05d9 \u05de\u05d1\u05d9\u05df \u05de\u05d4 \u05d4\u05e9\u05d5\u05e7 \u05e8\u05d5\u05d0\u05d4. \u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7, \u05de\u05e9\u05d0\u05d9\u05e8 \u05d0\u05ea \u05d4\u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4 \u05d1\u05d2\u05d5\u05d3\u05dc\u05d4, \u05d5\u05dc\u05d0 \u05e0\u05d5\u05ea\u05df \u05dc\u05ea\u05e7\u05d5\u05d5\u05d4 \u05d0\u05d5 \u05dc\u05db\u05d0\u05d1 \u05dc\u05d4\u05db\u05e8\u05d9\u05e2. \u05db\u05e4\u05d9 \u05e9\u05d0\u05de\u05e8\u05ea\u05d9 \u05d1\u05e2\u05d1\u05e8, \u05d0\u05d9 \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d7\u05d6\u05d5\u05ea, \u05d0\u05d1\u05dc \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d4\u05ea\u05db\u05d5\u05e0\u05df.",
+      "criteria_passed": [
+        "Earnings yield 12.62% is above the 5.0% floor for a Neutral posture",
+        "P/E 7.92 versus market median P/E 20.02",
+        "Debt to equity 0.45 is below the 1.0 gate and above the market median of 0.36 only modestly",
+        "Market temperature is Neutral, so no cycle-peak trim trigger applies",
+        "No hard disqualifier from the anti-pattern list applies"
+      ],
+      "criteria_failed": [
+        "Book equity and full-year profit are not reported in this snapshot, so the thesis-break check could not be completed",
+        "Dividend yield of 0.32% provides almost no carry while waiting",
+        "The 39.79% FCF yield looks implausibly high and cannot be verified here, so it is given no weight",
+        "The cause of the 18.55% decline is unknown"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 24,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [
+          79.18
+        ],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "You can't predict. You can prepare."
+    },
+    "input_tokens": 571,
+    "output_tokens": 3022,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1162,
+    "prompt_sha256": "f0908cf0e4efcd66cb4f086901f1386beec34351d200695ea4c57bb4b99bad62"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "REPX",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:54:52.312214+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "REPX",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "A stock that has fallen about 19% in 49 days and trades at a P/E near 4.8 must be cheap for a reason. The market is treating those earnings as a cyclical peak that will not last.",
+        "non_consensus_view": "I do not need to know where the underlying earnings are headed. The price already discounts a lot of bad news: the earnings yield is 20.9%, the free cash flow yield is 26.4%, and debt to equity is 0.38. The balance sheet is not stretched, so a fall in earnings need not become a permanent loss of capital.",
+        "why_consensus_might_be_wrong": "Low multiples on peak-looking earnings often turn out to be fair, so the consensus may be right about the cycle. But when the price is this low the market may be over-extrapolating the decline, as it does at every swing of the pendulum. I cannot confirm this from the snapshot. It does not say what drives the earnings, and a cheap multiple on earnings that are about to fall is a classic trap."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings hold up reasonably and the multiple partly re-rates, with the dividend yield of 4.15% paid while we wait",
+            "probability_pct": 30.0,
+            "return_pct": 35.0
+          },
+          {
+            "scenario": "Earnings normalise lower, the multiple stays low, and we mostly collect the dividend and cash generation",
+            "probability_pct": 50.0,
+            "return_pct": 10.0
+          },
+          {
+            "scenario": "Earnings fall sharply and the low P/E proves to be a value trap, with further price decline",
+            "probability_pct": 20.0,
+            "return_pct": -30.0
+          }
+        ],
+        "expected_return_pct": 9.5
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "The reported earnings and free cash flow are representative and not a cyclical peak. The snapshot gives no history to test this.",
+          "The business is cyclical and I do not know the commodity or demand drivers. I am not forecasting them.",
+          "Book equity positivity, full-year profit or loss, and interest coverage are not reported in this snapshot, so I could not check them. Debt to equity of 0.38 is below the 1.0 gate.",
+          "The 19% decline since entry is not a thesis break. It is a price move, and I do not know why it happened.",
+          "The credit environment stays functional enough that a company with moderate leverage can refinance."
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.5,
+      "thesis_en": "I start with the pendulum. The market temperature reads Neutral. It is neither fearful nor euphoric, so I am selective and do not hurry to deploy capital. I own REPX and I am down about 19% over 49 days. A price decline is not a sell trigger, and the position should be judged on whether the thesis has broken. The snapshot shows a P/E of 4.8, an earnings yield of 20.9%, a free cash flow yield of 26.4%, a dividend yield of 4.15% and debt to equity of 0.38. None of that signals a broken thesis, and the price sits far below the line where I would start trimming. But I cannot see book equity, full-year profitability or the earnings history, and cheap statistics on cyclical earnings are where investors get hurt, so I hold and do not add. As I wrote in The Most Important Thing, success in investing is not a function of what you buy but of what you pay. I will keep the position at a modest size and let the price and the cycle tell me more.",
+      "thesis_he": "\u05d0\u05e0\u05d9 \u05de\u05ea\u05d7\u05d9\u05dc \u05de\u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea. \u05d8\u05de\u05e4\u05e8\u05d8\u05d5\u05e8\u05ea \u05d4\u05e9\u05d5\u05e7 \u05e0\u05de\u05d3\u05d3\u05ea \u05db\u05e0\u05d9\u05d9\u05d8\u05e8\u05dc\u05d9\u05ea: \u05dc\u05d0 \u05e4\u05d7\u05d3 \u05d5\u05dc\u05d0 \u05d0\u05d5\u05e4\u05d5\u05e8\u05d9\u05d4, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9 \u05d5\u05dc\u05d0 \u05de\u05de\u05d4\u05e8 \u05dc\u05e4\u05e8\u05d5\u05e1 \u05d4\u05d5\u05df. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1-REPX \u05d5\u05e0\u05de\u05e6\u05d0 \u05d1\u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05dc \u05db-19% \u05d0\u05d7\u05e8\u05d9 49 \u05d9\u05de\u05d9\u05dd. \u05d9\u05e8\u05d9\u05d3\u05ea \u05de\u05d7\u05d9\u05e8 \u05d0\u05d9\u05e0\u05d4 \u05d8\u05e8\u05d9\u05d2\u05e8 \u05dc\u05de\u05db\u05d9\u05e8\u05d4, \u05d5\u05d9\u05e9 \u05dc\u05e9\u05e4\u05d5\u05d8 \u05d0\u05ea \u05d4\u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4 \u05dc\u05e4\u05d9 \u05d4\u05e9\u05d0\u05dc\u05d4 \u05d0\u05dd \u05d4\u05ea\u05d6\u05d4 \u05e0\u05e9\u05d1\u05e8\u05d4. \u05d4\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u05de\u05e8\u05d0\u05d9\u05dd \u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 4.8, \u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 20.9%, \u05ea\u05e9\u05d5\u05d0\u05ea \u05ea\u05d6\u05e8\u05d9\u05dd \u05d7\u05d5\u05e4\u05e9\u05d9 \u05e9\u05dc 26.4%, \u05ea\u05e9\u05d5\u05d0\u05ea \u05d3\u05d9\u05d1\u05d9\u05d3\u05e0\u05d3 \u05e9\u05dc 4.15% \u05d5\u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e9\u05dc 0.38. \u05e9\u05d5\u05dd \u05d3\u05d1\u05e8 \u05de\u05d6\u05d4 \u05dc\u05d0 \u05de\u05e6\u05d1\u05d9\u05e2 \u05e2\u05dc \u05ea\u05d6\u05d4 \u05e9\u05d1\u05d5\u05e8\u05d4, \u05d5\u05d4\u05de\u05d7\u05d9\u05e8 \u05e8\u05d7\u05d5\u05e7 \u05de\u05d0\u05d5\u05d3 \u05de\u05d4\u05e7\u05d5 \u05e9\u05d1\u05d5 \u05d4\u05d9\u05d9\u05ea\u05d9 \u05de\u05ea\u05d7\u05d9\u05dc \u05dc\u05e7\u05e6\u05e5. \u05d0\u05d1\u05dc \u05d0\u05d9\u05e0\u05d9 \u05e8\u05d5\u05d0\u05d4 \u05d0\u05ea \u05d4\u05d4\u05d5\u05df \u05d4\u05e2\u05e6\u05de\u05d9, \u05d0\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05d5\u05ea \u05d4\u05e9\u05e0\u05ea\u05d9\u05ea \u05d0\u05d5 \u05d0\u05ea \u05d4\u05d9\u05e1\u05d8\u05d5\u05e8\u05d9\u05d9\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd, \u05d5\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u05d6\u05d5\u05dc\u05d9\u05dd \u05e2\u05dc \u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05de\u05d7\u05d6\u05d5\u05e8\u05d9\u05d9\u05dd \u05d4\u05dd \u05d1\u05d3\u05d9\u05d5\u05e7 \u05d4\u05de\u05e7\u05d5\u05dd \u05e9\u05d1\u05d5 \u05de\u05e9\u05e7\u05d9\u05e2\u05d9\u05dd \u05e0\u05e4\u05d2\u05e2\u05d9\u05dd. \u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d5\u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3. \u05db\u05e4\u05d9 \u05e9\u05db\u05ea\u05d1\u05ea\u05d9 \u05d1\"\u05d4\u05d3\u05d1\u05e8 \u05d4\u05d7\u05e9\u05d5\u05d1 \u05d1\u05d9\u05d5\u05ea\u05e8\", \u05d4\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d1\u05d4\u05e9\u05e7\u05e2\u05d5\u05ea \u05d0\u05d9\u05e0\u05d4 \u05e4\u05d5\u05e0\u05e7\u05e6\u05d9\u05d4 \u05e9\u05dc \u05de\u05d4 \u05e9\u05e7\u05d5\u05e0\u05d9\u05dd \u05d0\u05dc\u05d0 \u05e9\u05dc \u05d4\u05de\u05d7\u05d9\u05e8 \u05e9\u05e9\u05d9\u05dc\u05de\u05ea. \u05d0\u05e9\u05d0\u05d9\u05e8 \u05d0\u05ea \u05d4\u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4 \u05d1\u05d2\u05d5\u05d3\u05dc \u05de\u05ea\u05d5\u05df \u05d5\u05d0\u05ea\u05df \u05dc\u05de\u05d7\u05d9\u05e8 \u05d5\u05dc\u05de\u05d7\u05d6\u05d5\u05e8 \u05dc\u05e1\u05e4\u05e8 \u05dc\u05d9 \u05e2\u05d5\u05d3.",
+      "criteria_passed": [
+        "Earnings yield 20.9% is far above the Neutral screen floor of 5.0%",
+        "Debt to equity 0.38 is below the 1.0 gate",
+        "Free cash flow yield 26.4% is positive and high",
+        "Dividend yield 4.15% pays the holder while waiting",
+        "No thesis-break trigger can be confirmed from the snapshot"
+      ],
+      "criteria_failed": [
+        "Book equity positivity not reported, so it could not be checked",
+        "Full-year profit or loss not reported, so it could not be checked",
+        "Earnings history is not in the snapshot, so cyclical-peak risk cannot be ruled out"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 18,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [
+          44.97,
+          50.0
+        ],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "It shouldn't take you too long to figure out that success in investing is not a function of what you buy. It's a function of what you pay."
+    },
+    "input_tokens": 570,
+    "output_tokens": 2917,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1163,
+    "prompt_sha256": "df9c9c2a714e24b819a9aff987564dafae8f4e02b5622fa346fab4eb36d36bca"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "UVE",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:55:10.236797+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "UVE",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "A stock at 7.1 times earnings, with a 14.1% earnings yield and a 30.4% free-cash-flow yield, looks like a bargain. The 8.72% loss since entry on 2026-11-02 looks like noise to be bought.",
+        "non_consensus_view": "Statistical cheapness is not safety. A multiple this far below the market median of about 20.0 may mean the market doubts that current earnings last. I own it because the balance sheet is light (debt-to-equity 0.15 against a market median of 0.36) and the price leaves room for error. I am not paying for a story.",
+        "why_consensus_might_be_wrong": "The cheap-looks-safe crowd may be capitalizing peak earnings. A free-cash-flow yield above 30% is unusually high, and I treat it with suspicion rather than comfort. The opposite crowd may be too pessimistic if earnings prove durable, and then the discount is the margin of safety. The snapshot does not describe the business, its earnings history or the source of the cash flow, so I cannot settle this. I am sizing for that uncertainty."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings prove durable and the multiple partly re-rates toward the market",
+            "probability_pct": 30.0,
+            "return_pct": 30.0
+          },
+          {
+            "scenario": "Earnings normalize lower, the multiple stays low and the dividend (1.79% yield) carries part of the return",
+            "probability_pct": 45.0,
+            "return_pct": 8.0
+          },
+          {
+            "scenario": "Earnings deteriorate and the low multiple proves a value trap",
+            "probability_pct": 25.0,
+            "return_pct": -25.0
+          }
+        ],
+        "expected_return_pct": 6.35
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "Reported earnings are representative and not at a cyclical peak. The snapshot gives no earnings history.",
+          "The 30.4% free-cash-flow yield reflects real, repeatable cash generation. I cannot verify its composition.",
+          "Book equity is positive and the last full year was profitable. Neither is reported in this snapshot, so I could not check the thesis-break tests.",
+          "The market stays in the middle of the pendulum's arc. Neutral is a reading, not a forecast.",
+          "The business description, sector and credit-cycle sensitivity are not in the snapshot, so I cannot judge how credit conditions affect it."
+        ],
+        "thesis_robust_to_multiple_futures": true
+      },
+      "confidence": 0.5,
+      "thesis_en": "Let me start with the pendulum. The market reads Neutral, with the median P/E near 20.0 and a large share of companies, about 45%, losing money. That is neither euphoria nor panic, so I stay selective and do not force anything. I own UVE, and the question is whether to keep it. At 7.1 times earnings, with debt-to-equity of 0.15, it sits well below the earnings-yield line I would use for fair value in a Neutral market. That is my margin of safety, and a price decline of 8.72% since entry is not a sell trigger. But I cannot see the business, the quality of the earnings or whether the 30.4% free-cash-flow yield is repeatable, so I hold at current size and do not add. As I wrote, you can't predict, you can prepare.",
+      "thesis_he": "\u05e0\u05ea\u05d7\u05d9\u05dc \u05de\u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea. \u05d4\u05e9\u05d5\u05e7 \u05d1\u05de\u05e6\u05d1 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9: \u05d4-P/E \u05d4\u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05e7\u05e8\u05d5\u05d1 \u05dc-20.0, \u05d5\u05e9\u05d9\u05e2\u05d5\u05e8 \u05d2\u05d1\u05d5\u05d4 \u05de\u05d4\u05d7\u05d1\u05e8\u05d5\u05ea, \u05db-45%, \u05de\u05e4\u05e1\u05d9\u05d3\u05d5\u05ea \u05db\u05e1\u05e3. \u05d6\u05d5 \u05dc\u05d0 \u05d0\u05d5\u05e4\u05d5\u05e8\u05d9\u05d4 \u05d5\u05d2\u05dd \u05dc\u05d0 \u05e4\u05d0\u05e0\u05d9\u05e7\u05d4, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05e0\u05e9\u05d0\u05e8 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9 \u05d5\u05dc\u05d0 \u05de\u05db\u05e8\u05d9\u05d7 \u05e9\u05d5\u05dd \u05d3\u05d1\u05e8. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1-UVE, \u05d5\u05d4\u05e9\u05d0\u05dc\u05d4 \u05d4\u05d9\u05d0 \u05d0\u05dd \u05dc\u05d4\u05de\u05e9\u05d9\u05da \u05dc\u05d4\u05d7\u05d6\u05d9\u05e7 \u05d1\u05d4. \u05d1\u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 7.1 \u05d5\u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e9\u05dc 0.15, \u05d4\u05de\u05e0\u05d9\u05d4 \u05e0\u05de\u05e6\u05d0\u05ea \u05d4\u05e8\u05d7\u05e7 \u05de\u05ea\u05d7\u05ea \u05dc\u05e7\u05d5 \u05d4\u05e9\u05d5\u05d5\u05d9 \u05d4\u05d4\u05d5\u05d2\u05df \u05e9\u05d4\u05d9\u05d9\u05ea\u05d9 \u05de\u05e9\u05ea\u05de\u05e9 \u05d1\u05d5 \u05d1\u05e9\u05d5\u05e7 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9. \u05d6\u05d4 \u05de\u05e8\u05d5\u05d5\u05d7 \u05d4\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e9\u05dc\u05d9, \u05d5\u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05dc 8.72% \u05de\u05d0\u05d6 \u05d4\u05db\u05e0\u05d9\u05e1\u05d4 \u05d0\u05d9\u05e0\u05d4 \u05e1\u05d9\u05d1\u05d4 \u05dc\u05de\u05db\u05d5\u05e8. \u05d0\u05d1\u05dc \u05d0\u05e0\u05d9 \u05dc\u05d0 \u05e8\u05d5\u05d0\u05d4 \u05d0\u05ea \u05d4\u05e2\u05e1\u05e7, \u05d0\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd, \u05d5\u05d0\u05dd \u05ea\u05e9\u05d5\u05d0\u05ea \u05ea\u05d6\u05e8\u05d9\u05dd \u05d4\u05de\u05d6\u05d5\u05de\u05e0\u05d9\u05dd \u05d4\u05d7\u05d5\u05e4\u05e9\u05d9 \u05e9\u05dc 30.4% \u05e0\u05d9\u05ea\u05e0\u05ea \u05dc\u05d7\u05d6\u05e8\u05d4. \u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1\u05d2\u05d5\u05d3\u05dc \u05d4\u05e0\u05d5\u05db\u05d7\u05d9 \u05d5\u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3. \u05db\u05e4\u05d9 \u05e9\u05db\u05ea\u05d1\u05ea\u05d9: \u05d0\u05d9 \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d7\u05d6\u05d5\u05ea, \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d4\u05ea\u05db\u05d5\u05e0\u05df.",
+      "criteria_passed": [
+        "Debt-to-equity 0.15, below the 1.0 gate and below the market median of 0.36",
+        "P/E 7.1 versus a market median of about 20.0, so the price is well below the Neutral-market fair-value line",
+        "Earnings yield 14.1%, above the 5.0% Neutral floor",
+        "No thesis-break trigger visible in the snapshot data",
+        "Not a hot-cycle purchase: the temperature reads Neutral"
+      ],
+      "criteria_failed": [
+        "Book equity and full-year profit or loss are not reported in the snapshot, so thesis-break tests could not be fully run",
+        "Earnings durability and the composition of the 30.4% free-cash-flow yield could not be verified",
+        "Business, sector and credit-cycle exposure are not described, so second-level analysis is incomplete"
+      ],
+      "position_size_pct": 3.5,
+      "expected_holding_period_months": 24,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "You can't predict. You can prepare."
+    },
+    "input_tokens": 572,
+    "output_tokens": 3050,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1163,
+    "prompt_sha256": "049f42d9841416488049d0bd120d6be36d0767c49c167aa3eb31f70212c6674e"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "KMPR",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:55:16.169084+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "KMPR",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "The shares are down about 15% from my entry at 34.82, and the first-level reading is that something is broken: a falling price means a weakening insurer. Many holders will want to sell to make the discomfort stop.",
+        "non_consensus_view": "A price decline is not a thesis break. The snapshot shows a P/E of 12.88 and an earnings yield of 7.77%, against a market median P/E of 20.02. Debt to equity is 0.44, versus a market median of 0.36. A 4.58% dividend yield pays me while I wait. I keep the position and do not add aggressively, because the evidence about underwriting quality is incomplete.",
+        "why_consensus_might_be_wrong": "Selling after a drop often turns a temporary markdown into a permanent loss. The market is neutral, not euphoric, so I am not forced to sell for cycle reasons. The consensus could also be right if the earnings are a peak in an insurance pricing cycle. This snapshot has no combined ratio, reserve data or book value, so I cannot rule that out."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings hold and the discount to the market narrows; I collect the dividend while the valuation partly normalizes",
+            "probability_pct": 25.0,
+            "return_pct": 30.0
+          },
+          {
+            "scenario": "Earnings are roughly steady, the stock grinds sideways to modestly higher, and the dividend does most of the work",
+            "probability_pct": 50.0,
+            "return_pct": 10.0
+          },
+          {
+            "scenario": "Underwriting or reserve problems appear that this snapshot cannot show; earnings fall and the multiple compresses further",
+            "probability_pct": 25.0,
+            "return_pct": -20.0
+          }
+        ],
+        "expected_return_pct": 7.5
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "That the reported P/E of 12.88 reflects sustainable earnings and not a cyclical peak in insurance pricing",
+          "That the 31.88% free cash flow yield is not distorted by insurance float and premium timing; I do not take it at face value",
+          "That leverage stays near the reported debt to equity of 0.44",
+          "That the market stays near neutral and does not swing toward fear or euphoria",
+          "That book equity stays positive and the company does not report a full-year loss; the snapshot gives me no figure to check either",
+          "The scenario probabilities and returns above are my own judgment, not data from the snapshot"
+        ],
+        "thesis_robust_to_multiple_futures": true
+      },
+      "confidence": 0.45,
+      "thesis_en": "Before I look at the security, I look at the pendulum: the market sits at Neutral, with median P/E 20.02 and no extreme of fear or greed. In that setting I do not need to be a hero, and I do not need to sell something merely because it has fallen. I own Kemper at a loss of about 15% against my 34.82 entry. At a P/E of 12.88, an earnings yield of 7.77%, debt to equity of 0.44 and a 4.58% dividend yield, the price sits comfortably inside the Neutral earnings-yield floor of 5.0% the playbook uses. But the snapshot has no combined ratio, reserve development or book value, so I cannot verify the quality of those earnings, and that limits my conviction. I hold, add nothing until I know more, and remember that the price falling is not the same as the thesis breaking.",
+      "thesis_he": "\u05dc\u05e4\u05e0\u05d9 \u05e9\u05d0\u05e0\u05d9 \u05de\u05e1\u05ea\u05db\u05dc \u05e2\u05dc \u05d4\u05e0\u05d9\u05d9\u05e8 \u05e2\u05e6\u05de\u05d5, \u05d0\u05e0\u05d9 \u05d1\u05d5\u05d3\u05e7 \u05d0\u05d9\u05e4\u05d4 \u05e0\u05de\u05e6\u05d0 \u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea: \u05d4\u05e9\u05d5\u05e7 \u05e0\u05de\u05e6\u05d0 \u05d1\"\u05e0\u05d9\u05d8\u05e8\u05dc\u05d9\", \u05e2\u05dd \u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05e9\u05dc 20.02, \u05d1\u05dc\u05d9 \u05e7\u05d9\u05e6\u05d5\u05df \u05e9\u05dc \u05e4\u05d7\u05d3 \u05d0\u05d5 of \u05d7\u05de\u05d3\u05e0\u05d5\u05ea. \u05d1\u05e1\u05d1\u05d9\u05d1\u05d4 \u05db\u05d6\u05d5 \u05d0\u05d9\u05df \u05dc\u05d9 \u05e6\u05d5\u05e8\u05da \u05dc\u05d4\u05d9\u05d5\u05ea \u05d2\u05d9\u05d1\u05d5\u05e8, \u05d5\u05d0\u05d9\u05df \u05dc\u05d9 \u05e6\u05d5\u05e8\u05da \u05dc\u05de\u05db\u05d5\u05e8 \u05e8\u05e7 \u05db\u05d9 \u05d4\u05de\u05d7\u05d9\u05e8 \u05d9\u05e8\u05d3. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1\u05e7\u05de\u05e4\u05e8 \u05d1\u05d4\u05e4\u05e1\u05d3 \u05e9\u05dc \u05db-15% \u05de\u05de\u05d7\u05d9\u05e8 \u05d4\u05db\u05e0\u05d9\u05e1\u05d4 \u05e9\u05dc\u05d9, 34.82. \u05d1\u05de\u05db\u05e4\u05d9\u05dc \u05e9\u05dc 12.88, \u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 7.77%, \u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e9\u05dc 0.44 \u05d5\u05ea\u05e9\u05d5\u05d0\u05ea \u05d3\u05d9\u05d1\u05d9\u05d3\u05e0\u05d3 \u05e9\u05dc 4.58%, \u05d4\u05de\u05d7\u05d9\u05e8 \u05e0\u05de\u05e6\u05d0 \u05e0\u05d5\u05d7 \u05de\u05e2\u05dc \u05e8\u05e3 \u05ea\u05e9\u05d5\u05d0\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7 \u05d4\u05e0\u05d9\u05d8\u05e8\u05dc\u05d9 \u05e9\u05dc 5.0% \u05e9\u05d1\u05d5 \u05de\u05e9\u05ea\u05de\u05e9 \u05d4\u05ea\u05d9\u05e7. \u05d0\u05d1\u05dc \u05d1\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u05d0\u05d9\u05df \u05d9\u05d7\u05e1 \u05de\u05e9\u05d5\u05dc\u05d1, \u05d4\u05ea\u05e4\u05ea\u05d7\u05d5\u05ea \u05e2\u05ea\u05d5\u05d3\u05d5\u05ea \u05d0\u05d5 \u05d4\u05d5\u05df \u05e2\u05e6\u05de\u05d9, \u05d5\u05dc\u05db\u05df \u05d0\u05d9\u05e0\u05d9 \u05d9\u05db\u05d5\u05dc \u05dc\u05d0\u05de\u05ea \u05d0\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd, \u05d5\u05d6\u05d4 \u05de\u05d2\u05d1\u05d9\u05dc \u05d0\u05ea \u05d4\u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e9\u05dc\u05d9. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7, \u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3 \u05e2\u05d3 \u05e9\u05d0\u05d3\u05e2 \u05d9\u05d5\u05ea\u05e8, \u05d5\u05e0\u05d6\u05db\u05e8 \u05e9\u05d9\u05e8\u05d9\u05d3\u05ea \u05de\u05d7\u05d9\u05e8 \u05d0\u05d9\u05e0\u05e0\u05d4 \u05e9\u05d1\u05d9\u05e8\u05ea \u05d4\u05ea\u05d6\u05d4.",
+      "criteria_passed": [
+        "Earnings yield 7.77% is above the 5.0% Neutral-posture floor",
+        "P/E 12.88 is below the market median P/E of 20.02",
+        "Debt to equity 0.44 is below the 1.0 gate",
+        "Dividend yield 4.58% pays the holder while waiting",
+        "Market temperature is Neutral, so there is no cycle-driven reason to sell"
+      ],
+      "criteria_failed": [
+        "Combined ratio, reserve development and underwriting quality are not in the snapshot, so they could not be checked",
+        "Book equity and full-year net income are not reported in the snapshot, so the thesis-break gates could not be fully verified",
+        "The 31.88% FCF yield is not credible as a standalone measure for an insurer and is not relied on",
+        "Margin of safety is not independently confirmed without insurance-specific data"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 24,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "Rule number one: most things will prove to be cyclical. Rule number two: some of the greatest opportunities for gain and loss come when other people forget rule number one."
+    },
+    "input_tokens": 571,
+    "output_tokens": 2829,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1162,
+    "prompt_sha256": "25e7d8ee8fc721c5ec18a4b307df874f7bbb39809b8bd428c71dba614007d462"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "FOR",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:55:17.065444+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "FOR",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "A drop of about 12% in 23 days says the market is skeptical that these earnings last. A price-to-earnings ratio of 7.05 against a market median of about 20.0 is how the market prices earnings it thinks are near a peak or low quality.",
+        "non_consensus_view": "I do not need to predict an earnings rebound. At 19.60 the earnings yield is 14.18% and the free-cash-flow yield is 28.89%, with debt-to-equity of 0.41 against a market median of 0.36. If even part of those earnings proves durable, I am paid for waiting. If they are not durable, a modest balance sheet limits the damage.",
+        "why_consensus_might_be_wrong": "Pessimism about earnings that look too good often overshoots. The market is not hot: median P/E is 20.0 and 45.5% of names have negative net income. A cheap stock in a neutral market can be a real bargain, not a value trap. But I must be honest that a free-cash-flow yield this high can also reflect timing in working capital or cyclical peak margins, and I cannot tell which from this snapshot."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings prove durable and the market re-rates the multiple toward the market median",
+            "probability_pct": 30.0,
+            "return_pct": 25.0
+          },
+          {
+            "scenario": "Earnings roughly hold and the stock drifts higher on cash generation",
+            "probability_pct": 45.0,
+            "return_pct": 8.0
+          },
+          {
+            "scenario": "Earnings are at a cyclical peak and fall sharply, with the low multiple justified",
+            "probability_pct": 25.0,
+            "return_pct": -25.0
+          }
+        ],
+        "expected_return_pct": 4.85
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "That the reported earnings of about a 14.18% yield are recurring and not peak or one-off. The snapshot gives no earnings history to test this.",
+          "That the 28.89% free-cash-flow yield is not inflated by working-capital timing. I cannot verify this.",
+          "That book equity is positive and the last full year was not a loss. Neither is reported in this snapshot, so those thesis-break checks were not performed.",
+          "That debt-to-equity of 0.41 reflects the true capital structure. The maturity profile and the nature of the debt are not given.",
+          "That the Neutral market temperature does not turn sharply. I make no forecast about that."
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.5,
+      "thesis_en": "Before looking at the security, I note that the pendulum is in the middle: median P/E is 20.0, 45.5% of companies have negative earnings and the quant posture is Neutral. That is neither a reason to press nor a reason to run. I own FOR, and I am down 11.86% after 23 days, but a price decline is not a broken thesis. At 7.05 times earnings, with a 14.18% earnings yield, a 28.89% free-cash-flow yield and debt-to-equity of 0.41, I am being paid to be patient. What I cannot confirm from this snapshot is whether book equity is positive, whether the last full year was profitable, or how durable these earnings are. Because of those gaps I keep the position and do not add. I will revisit if the evidence turns, but a falling price alone is not that evidence.",
+      "thesis_he": "\u05dc\u05e4\u05e0\u05d9 \u05e9\u05d0\u05e0\u05d9 \u05de\u05e1\u05ea\u05db\u05dc \u05e2\u05dc \u05d4\u05de\u05e0\u05d9\u05d4, \u05d0\u05e0\u05d9 \u05d1\u05d5\u05d3\u05e7 \u05d0\u05d9\u05e4\u05d4 \u05e0\u05de\u05e6\u05d0 \u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea: \u05d4-P/E \u05d4\u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05d4\u05d5\u05d0 20.0, \u05dc-45.5% \u05de\u05d4\u05d7\u05d1\u05e8\u05d5\u05ea \u05d9\u05e9 \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc\u05d9\u05dc\u05d9, \u05d5\u05d4\u05ea\u05e0\u05d5\u05d7\u05d4 \u05d4\u05db\u05de\u05d5\u05ea\u05d9\u05ea \u05d4\u05d9\u05d0 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9\u05ea. \u05d0\u05d9\u05df \u05db\u05d0\u05df \u05e1\u05d9\u05d1\u05d4 \u05dc\u05dc\u05d7\u05d5\u05e5 \u05e2\u05dc \u05d4\u05d2\u05d6 \u05d5\u05d0\u05d9\u05df \u05e1\u05d9\u05d1\u05d4 \u05dc\u05d1\u05e8\u05d5\u05d7. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1-FOR \u05d5\u05e0\u05de\u05e6\u05d0 \u05d1\u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05dc 11.86% \u05d0\u05d7\u05e8\u05d9 23 \u05d9\u05de\u05d9\u05dd, \u05d0\u05d1\u05dc \u05d9\u05e8\u05d9\u05d3\u05ea \u05de\u05d7\u05d9\u05e8 \u05d0\u05d9\u05e0\u05e0\u05d4 \u05d4\u05d5\u05db\u05d7\u05d4 \u05e9\u05d4\u05ea\u05d6\u05d4 \u05e0\u05e9\u05d1\u05e8\u05d4. \u05d1-P/E \u05e9\u05dc 7.05, \u05e2\u05dd \u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 14.18%, \u05ea\u05e9\u05d5\u05d0\u05ea \u05ea\u05d6\u05e8\u05d9\u05dd \u05d7\u05d5\u05e4\u05e9\u05d9 \u05e9\u05dc 28.89% \u05d5\u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e9\u05dc 0.41, \u05de\u05e9\u05dc\u05de\u05d9\u05dd \u05dc\u05d9 \u05e2\u05dc \u05d4\u05e1\u05d1\u05dc\u05e0\u05d5\u05ea. \u05de\u05d4 \u05e9\u05d0\u05e0\u05d9 \u05dc\u05d0 \u05d9\u05db\u05d5\u05dc \u05dc\u05d0\u05de\u05ea \u05de\u05d4\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u05e9\u05dc\u05e4\u05e0\u05d9\u05d9 \u05d4\u05d5\u05d0 \u05d0\u05dd \u05d4\u05d4\u05d5\u05df \u05d4\u05e2\u05e6\u05de\u05d9 \u05d7\u05d9\u05d5\u05d1\u05d9, \u05d0\u05dd \u05d4\u05e9\u05e0\u05d4 \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d4 \u05d4\u05e1\u05ea\u05d9\u05d9\u05de\u05d4 \u05d1\u05e8\u05d5\u05d5\u05d7, \u05d5\u05e2\u05d3 \u05db\u05de\u05d4 \u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d4\u05d0\u05dc\u05d4 \u05e2\u05de\u05d9\u05d3\u05d9\u05dd. \u05d1\u05d2\u05dc\u05dc \u05d4\u05d7\u05d5\u05e1\u05e8\u05d9\u05dd \u05d4\u05d0\u05dc\u05d4 \u05d0\u05e0\u05d9 \u05e9\u05d5\u05de\u05e8 \u05e2\u05dc \u05d4\u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4 \u05d5\u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3. \u05d0\u05d1\u05d3\u05d5\u05e7 \u05de\u05d7\u05d3\u05e9 \u05d0\u05dd \u05d4\u05e8\u05d0\u05d9\u05d5\u05ea \u05d9\u05e9\u05ea\u05e0\u05d5, \u05d0\u05d1\u05dc \u05de\u05d7\u05d9\u05e8 \u05d9\u05d5\u05e8\u05d3 \u05dc\u05d1\u05d3\u05d5 \u05d0\u05d9\u05e0\u05e0\u05d5 \u05e8\u05d0\u05d9\u05d4 \u05db\u05d6\u05d0\u05ea.",
+      "criteria_passed": [
+        "Debt-to-equity 0.41, below the 1.0 gate",
+        "Earnings yield 14.18%, far above the 5.0% Neutral screen floor",
+        "P/E 7.05 against a market median of 20.0",
+        "Free-cash-flow yield 28.89%",
+        "Market posture Neutral, so no cycle-peak sell trigger",
+        "Price is well below the screen's fair-value line, so neither trim trigger applies"
+      ],
+      "criteria_failed": [
+        "Book equity positivity not reported in this snapshot, so not verified",
+        "Last full-year profitability not reported, so not verified",
+        "Durability of earnings and cash flow cannot be assessed from the data given"
+      ],
+      "position_size_pct": 3.5,
+      "expected_holding_period_months": 24,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "Rule number one: most things will prove to be cyclical. Rule number two: some of the greatest opportunities for gain and loss come when other people forget rule number one."
+    },
+    "input_tokens": 568,
+    "output_tokens": 3133,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1150,
+    "prompt_sha256": "fb8e0f0893589e17df6bdf263f94ed209b62162a7db7ddf698822aced22519a4"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "PIPR",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:55:17.532810+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "PIPR",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "The market is pricing this stock as though its earnings will not last. A P/E of 3.39 and an earnings yield of 29.48%, against a market median P/E of 20.02, say that investors expect these profits to shrink. Anyone who bought at 62.61 and now sits 14.28% under water is being told the same story.",
+        "non_consensus_view": "I do not need to call the next quarter. A 23-day-old loss is not a thesis break, and volatility is not risk. The balance sheet is nearly unlevered (debt to equity 0.0108), free cash flow yield is 15.41% and the dividend yield is 3.03%. The price already assumes a lot of mean reversion, so I keep the shares and do not add on enthusiasm or panic.",
+        "why_consensus_might_be_wrong": "Pessimism may be excessive if earnings prove more durable than the multiple implies. But a very low P/E can also be a trap, because earnings may sit near a cyclical peak. I take the multiple as a signal to investigate, not as proof of a bargain. The snapshot does not give earnings history, so I cannot say which case this is."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings prove durable and the multiple re-rates part of the way",
+            "probability_pct": 30.0,
+            "return_pct": 35.0
+          },
+          {
+            "scenario": "Earnings normalize lower, the multiple stays depressed, and the dividend and cash yield carry the return",
+            "probability_pct": 45.0,
+            "return_pct": 5.0
+          },
+          {
+            "scenario": "Cyclical downturn hits earnings and the market de-rates the stock further",
+            "probability_pct": 25.0,
+            "return_pct": -30.0
+          }
+        ],
+        "expected_return_pct": 5.25
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "I assume the earnings behind the 3.39 P/E are not a one-time or peak-cycle figure. Earnings history is not in the snapshot, so I cannot verify this.",
+          "Book equity positive and full-year profit are not directly reported. I infer a positive EPS only from the positive P/E.",
+          "I assume the near-zero leverage (debt to equity 0.0108) persists and that no hidden liabilities are untagged.",
+          "I do not know the business-line mix or how sensitive it is to capital-market activity, and I do not forecast the credit or deal cycle.",
+          "The portfolio weight of this holding is not given, so I cannot confirm its size against my 3-4% Neutral-posture target."
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.5,
+      "thesis_en": "I start with the pendulum. The market temperature reads Neutral (score -1.0), with 45.5% of companies reporting negative net income. That is neither euphoria nor panic, so I stay selective and do not force anything. I own PIPR, and the position is down 14.28% after 23 days. A price decline is not a reason to sell, and the thesis has not broken: debt to equity is 0.0108, free cash flow yield is 15.41%, and the earnings yield of 29.48% is far above the 5.0% floor my Neutral posture requires. But a P/E of 3.39 makes me ask what the market knows about the durability of those earnings. Without earnings history I cannot answer, so I hold, I do not add, and I accept that I don't know. As I have said, you can't predict, but you can prepare.",
+      "thesis_he": "\u05d0\u05e0\u05d9 \u05de\u05ea\u05d7\u05d9\u05dc \u05de\u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea. \u05d8\u05de\u05e4\u05e8\u05d8\u05d5\u05e8\u05ea \u05d4\u05e9\u05d5\u05e7 \u05e0\u05de\u05e6\u05d0\u05ea \u05d1\"\u05e0\u05d9\u05d8\u05e8\u05dc\u05d9\" (\u05e6\u05d9\u05d5\u05df -1.0), \u05d5-45.5% \u05de\u05d4\u05d7\u05d1\u05e8\u05d5\u05ea \u05de\u05d3\u05d5\u05d5\u05d7\u05d5\u05ea \u05e2\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e0\u05e7\u05d9 \u05e9\u05dc\u05d9\u05dc\u05d9. \u05d6\u05d5 \u05dc\u05d0 \u05d0\u05d5\u05e4\u05d5\u05e8\u05d9\u05d4 \u05d5\u05d2\u05dd \u05dc\u05d0 \u05e4\u05d0\u05e0\u05d9\u05e7\u05d4, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05e0\u05e9\u05d0\u05e8 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9 \u05d5\u05dc\u05d0 \u05db\u05d5\u05e4\u05d4 \u05d3\u05d1\u05e8. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1-PIPR, \u05d5\u05d4\u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4 \u05d9\u05e8\u05d3\u05d4 \u05d1-14.28% \u05d0\u05d7\u05e8\u05d9 23 \u05d9\u05de\u05d9\u05dd. \u05d9\u05e8\u05d9\u05d3\u05ea \u05de\u05d7\u05d9\u05e8 \u05d0\u05d9\u05e0\u05e0\u05d4 \u05e1\u05d9\u05d1\u05d4 \u05dc\u05de\u05db\u05d5\u05e8, \u05d5\u05d4\u05ea\u05d6\u05d4 \u05dc\u05d0 \u05e0\u05e9\u05d1\u05e8\u05d4: \u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e2\u05d5\u05de\u05d3 \u05e2\u05dc 0.0108, \u05ea\u05e9\u05d5\u05d0\u05ea \u05ea\u05d6\u05e8\u05d9\u05dd \u05d4\u05de\u05d6\u05d5\u05de\u05e0\u05d9\u05dd \u05d4\u05d7\u05d5\u05e4\u05e9\u05d9 \u05d4\u05d9\u05d0 15.41%, \u05d5\u05ea\u05e9\u05d5\u05d0\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 29.48% \u05d2\u05d1\u05d5\u05d4\u05d4 \u05d1\u05d4\u05e8\u05d1\u05d4 \u05de\u05d4\u05e8\u05e3 \u05e9\u05dc 5.0% \u05e9\u05d4\u05d9\u05e6\u05d9\u05d1\u05d4 \u05d4\u05e0\u05d9\u05d8\u05e8\u05dc\u05d9\u05ea \u05e9\u05dc\u05d9 \u05d3\u05d5\u05e8\u05e9\u05ea. \u05d0\u05d1\u05dc \u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 3.39 \u05de\u05e2\u05dc\u05d4 \u05d0\u05e6\u05dc\u05d9 \u05e9\u05d0\u05dc\u05d4 \u05de\u05d4 \u05d4\u05e9\u05d5\u05e7 \u05d9\u05d5\u05d3\u05e2 \u05e2\u05dc \u05e2\u05de\u05d9\u05d3\u05d5\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d4\u05d0\u05dc\u05d4. \u05d1\u05dc\u05d9 \u05d4\u05d9\u05e1\u05d8\u05d5\u05e8\u05d9\u05d9\u05ea \u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d0\u05d9\u05df \u05dc\u05d9 \u05ea\u05e9\u05d5\u05d1\u05d4, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7, \u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3, \u05d5\u05de\u05e7\u05d1\u05dc \u05e9\u05d0\u05e0\u05d9 \u05dc\u05d0 \u05d9\u05d5\u05d3\u05e2. \u05db\u05e4\u05d9 \u05e9\u05d0\u05de\u05e8\u05ea\u05d9, \u05d0\u05d9 \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d7\u05d6\u05d5\u05ea, \u05d0\u05d1\u05dc \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d4\u05ea\u05db\u05d5\u05e0\u05df.",
+      "criteria_passed": [
+        "Debt to equity 0.0108, well under the 1.0 gate",
+        "Positive P/E (3.39), so a full-year loss is not indicated",
+        "Earnings yield 29.48%, far above the 5.0% Neutral-posture floor",
+        "Free cash flow yield 15.41%",
+        "Dividend yield 3.03%",
+        "No hard anti-pattern triggered: no leverage, no peak-optimism purchase, not a hot-sector chase"
+      ],
+      "criteria_failed": [
+        "Durability of earnings cannot be verified: no earnings history in the snapshot",
+        "Book equity positive is not reported in this snapshot, so that check was not performed",
+        "Market breadth is mixed: 45.5% of companies show negative net income",
+        "Current portfolio weight is not given, so sizing against target cannot be checked"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 24,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "You can't predict. You can prepare."
+    },
+    "input_tokens": 572,
+    "output_tokens": 3389,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1164,
+    "prompt_sha256": "3aaeb8049a90ca6462d13098e960b5681056ebad77a4f0f48c947e3e360833c0"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "ROOT",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:55:37.740277+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "ROOT",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "The market treats a small, newer insurer as a story of unproven underwriting. It is priced at a modest multiple (P/E 16.15), below the median of the stocks surveyed (20.02), because investors do not trust earnings that have only recently turned positive.",
+        "non_consensus_view": "At this price the earnings yield of 6.19% clears the 5.0% floor my Neutral posture requires. I do not need the market to love the company, only for earnings to prove durable enough that the multiple does not compress further.",
+        "why_consensus_might_be_wrong": "Skeptics may be extrapolating a short, volatile earnings record into permanent fragility. But the consensus may also be right. Insurance underwriting is cyclical, and a good run of results is when competitors loosen pricing. The 35.19% free cash flow yield in the snapshot looks too high to take at face value for an insurer, because float and claims timing can inflate it. I give it no weight."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Underwriting results hold up, the multiple stays near current levels, and earnings compound modestly",
+            "probability_pct": 50.0,
+            "return_pct": 12.0
+          },
+          {
+            "scenario": "Earnings durability is recognised, the multiple re-rates toward the market median, and the price approaches the screen's fair-value line",
+            "probability_pct": 20.0,
+            "return_pct": 35.0
+          },
+          {
+            "scenario": "Underwriting deteriorates or competitive pricing erodes margins, and the thesis breaks",
+            "probability_pct": 30.0,
+            "return_pct": -20.0
+          }
+        ],
+        "expected_return_pct": 7.0
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "That reported earnings, which give the P/E of 16.15, are durable and not a one-off good stretch",
+          "That the 0.60 debt-to-equity ratio is a fair picture of leverage. Book equity, full-year profit or loss, and insurance-specific measures such as loss ratios and reserves are not in this snapshot and I could not check them",
+          "That the credit and insurance-pricing cycle does not turn sharply against the company. I do not know when it will, and my thesis does not depend on its timing",
+          "That the 35.19% free cash flow yield is not a sound basis for valuation. I disregard it",
+          "That the market temperature inputs are reliable. The median yield is reported as 0.0%, which looks odd, and 45% of companies surveyed have negative net income"
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.45,
+      "thesis_en": "Before looking at the stock I ask where the pendulum is. The reading is Neutral: median P/E near 20, moderate leverage, but nearly half the companies surveyed are losing money. That is neither a cold market to lean into nor a hot one to flee, so I stay selective. I own ROOT, down about 7% in 23 days, and a price decline is not a reason to sell. The earnings yield of 6.19% sits above my 5.0% Neutral floor and D/E of 0.60 is inside my gate, so the thesis is intact. But I could not check book equity, full-year profit or loss, or the insurance-specific measures. I hold the position without adding to it, and I do not average down on a short earnings record.",
+      "thesis_he": "\u05dc\u05e4\u05e0\u05d9 \u05e9\u05d0\u05e0\u05d9 \u05de\u05e1\u05ea\u05db\u05dc \u05e2\u05dc \u05d4\u05de\u05e0\u05d9\u05d4, \u05d0\u05e0\u05d9 \u05e9\u05d5\u05d0\u05dc \u05d0\u05d9\u05e4\u05d4 \u05e0\u05de\u05e6\u05d0 \u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea. \u05d4\u05e7\u05e8\u05d9\u05d0\u05d4 \u05d4\u05d9\u05d0 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9\u05ea: \u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05e7\u05e8\u05d5\u05d1 \u05dc-20, \u05de\u05d9\u05e0\u05d5\u05e3 \u05de\u05ea\u05d5\u05df, \u05d0\u05d1\u05dc \u05db\u05de\u05e2\u05d8 \u05de\u05d7\u05e6\u05d9\u05ea \u05de\u05d4\u05d7\u05d1\u05e8\u05d5\u05ea \u05e9\u05e0\u05e1\u05e7\u05e8\u05d5 \u05de\u05e4\u05e1\u05d9\u05d3\u05d5\u05ea \u05db\u05e1\u05e3. \u05d6\u05d4 \u05dc\u05d0 \u05e9\u05d5\u05e7 \u05e7\u05e8 \u05e9\u05d0\u05e4\u05e9\u05e8 \u05dc\u05d4\u05d9\u05e9\u05e2\u05df \u05e2\u05dc\u05d9\u05d5, \u05d5\u05d2\u05dd \u05dc\u05d0 \u05e9\u05d5\u05e7 \u05d7\u05dd \u05e9\u05e6\u05e8\u05d9\u05da \u05dc\u05d1\u05e8\u05d5\u05d7 \u05de\u05de\u05e0\u05d5, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05e0\u05e9\u05d0\u05e8 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9. ROOT \u05db\u05d1\u05e8 \u05d1\u05d9\u05d3\u05d9\u05d9, \u05d5\u05d4\u05d9\u05d0 \u05d9\u05e8\u05d3\u05d4 \u05db-7% \u05d1-23 \u05d9\u05de\u05d9\u05dd, \u05d0\u05d1\u05dc \u05d9\u05e8\u05d9\u05d3\u05ea \u05de\u05d7\u05d9\u05e8 \u05d0\u05d9\u05e0\u05e0\u05d4 \u05e1\u05d9\u05d1\u05d4 \u05dc\u05de\u05db\u05d5\u05e8. \u05ea\u05e9\u05d5\u05d0\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 6.19% \u05de\u05e2\u05dc \u05d4\u05e8\u05e3 \u05d4\u05e0\u05d9\u05d8\u05e8\u05dc\u05d9 \u05e9\u05dc\u05d9 \u05e9\u05dc 5.0%, \u05d5\u05d9\u05d7\u05e1 \u05d4\u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e9\u05dc 0.60 \u05d1\u05ea\u05d5\u05da \u05d4\u05d2\u05d1\u05d5\u05dc \u05e9\u05dc\u05d9, \u05db\u05da \u05e9\u05d4\u05ea\u05d6\u05d4 \u05e9\u05dc\u05de\u05d4. \u05e2\u05dd \u05d6\u05d0\u05ea, \u05dc\u05d0 \u05d9\u05db\u05d5\u05dc\u05ea\u05d9 \u05dc\u05d1\u05d3\u05d5\u05e7 \u05d4\u05d5\u05df \u05e2\u05e6\u05de\u05d9, \u05e8\u05d5\u05d5\u05d7 \u05d0\u05d5 \u05d4\u05e4\u05e1\u05d3 \u05e9\u05e0\u05ea\u05d9, \u05d0\u05d5 \u05de\u05d3\u05d3\u05d9 \u05d1\u05d9\u05d8\u05d5\u05d7 \u05d9\u05d9\u05e2\u05d5\u05d3\u05d9\u05d9\u05dd. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1\u05dc\u05d9 \u05dc\u05d4\u05d5\u05e1\u05d9\u05e3, \u05d5\u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3 \u05db\u05e9\u05d4\u05de\u05d7\u05d9\u05e8 \u05d9\u05d5\u05e8\u05d3 \u05e2\u05dc \u05e1\u05de\u05da \u05d4\u05d9\u05e1\u05d8\u05d5\u05e8\u05d9\u05d9\u05ea \u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05e7\u05e6\u05e8\u05d4.",
+      "criteria_passed": [
+        "Earnings yield 6.19% is above the 5.0% floor for a Neutral posture",
+        "P/E of 16.15 is below the surveyed median P/E of 20.02",
+        "Debt-to-equity of 0.60 is below the 1.0 gate",
+        "Market posture is Neutral, so selective holding is allowed and no hot-cycle trim is triggered"
+      ],
+      "criteria_failed": [
+        "Book equity positivity not reported in this snapshot, so not verified",
+        "Full-year profit or loss not reported in this snapshot, so not verified",
+        "Insurance-specific measures (loss ratio, reserves, combined ratio) not provided, so not verified",
+        "Free cash flow yield of 35.19% is not credible for an insurer, so it is excluded from the case",
+        "No clear margin of safety beyond the earnings-yield screen, which keeps this a hold and not an add"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 24,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [
+          37.8,
+          47.2
+        ],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "You can't predict. You can prepare."
+    },
+    "input_tokens": 568,
+    "output_tokens": 3285,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1146,
+    "prompt_sha256": "792db9df6cf6f92ab15d2e74d60bc8471b055196d8ee388d524d793cd28a0422"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "LYFT",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:55:41.465529+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "LYFT",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "A price-to-earnings ratio of 2.26 and an earnings yield of 44.3% look like a screaming bargain to a first-level screen. The simple conclusion is to buy it or add to it.",
+        "non_consensus_view": "A multiple that low is not a gift. It is the market saying it does not believe the earnings will last. I keep the position because the balance sheet leverage is modest (debt to equity 0.35) and the price is far below the 20.0x median P/E in the snapshot. I will not add until I understand what the earnings are made of.",
+        "why_consensus_might_be_wrong": "The consensus that this is cheap may be wrong if the trailing earnings include non-recurring items. The snapshot does not tell me. The market may also be too pessimistic if the earnings are durable. Either way, the price is the market's verdict on durability, and I cannot verify that verdict from this data."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings prove largely durable and the market re-rates the shares toward the market median multiple",
+            "probability_pct": 30.0,
+            "return_pct": 40.0
+          },
+          {
+            "scenario": "Earnings are partly durable and the shares drift sideways to modestly higher",
+            "probability_pct": 40.0,
+            "return_pct": 10.0
+          },
+          {
+            "scenario": "Trailing earnings prove largely non-recurring and the shares de-rate further",
+            "probability_pct": 30.0,
+            "return_pct": -30.0
+          }
+        ],
+        "expected_return_pct": 7.0
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "That the reported P/E of 2.26 reflects recurring earnings. The snapshot does not say, and I cannot check.",
+          "The reported free cash flow yield is 0.0%. I cannot tell whether that means zero cash flow or an untagged field, so I do not rely on it.",
+          "Book equity, revenue, margins and full-year results are not in the snapshot, so I cannot check the thesis-break tests on equity or losses.",
+          "That credit conditions stay accommodating. I do not forecast the macro path.",
+          "The market temperature reading is a mixed Neutral reading, with 45% of companies showing negative net income. That is not a confident signal."
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.4,
+      "thesis_en": "The pendulum reads Neutral. The median P/E is 20.0, about 45% of companies have negative earnings, and median leverage is 0.36. That is neither the fear that makes me aggressive nor the euphoria that makes me defensive, so I stay selective. I own LYFT, bought at 16.78 and now 15.37, down 8.4% in 22 days, and a price decline alone is not a reason to sell. A P/E of 2.26 makes me more curious than excited, because I have learned that when something looks too cheap, the first question is what the market knows that I do not. Debt to equity of 0.35 gives me some protection, but without evidence that the earnings recur, with free cash flow, book equity and revenue missing from the snapshot, I will hold and neither add nor trim. As I wrote in The Most Important Thing, it is not what you buy but what you pay, and I cannot yet say that I paid for durable earnings.",
+      "thesis_he": "\u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea \u05d1\u05de\u05e6\u05d1 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9: \u05de\u05db\u05e4\u05d9\u05dc \u05d4\u05e8\u05d5\u05d5\u05d7 \u05d4\u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05d4\u05d5\u05d0 20.0, \u05db-45% \u05de\u05d4\u05d7\u05d1\u05e8\u05d5\u05ea \u05de\u05d3\u05d5\u05d5\u05d7\u05d5\u05ea \u05e2\u05dc \u05d4\u05e4\u05e1\u05d3, \u05d5\u05d4\u05de\u05d9\u05e0\u05d5\u05e3 \u05d4\u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05d4\u05d5\u05d0 0.36. \u05d6\u05d4 \u05dc\u05d0 \u05d4\u05e4\u05d7\u05d3 \u05e9\u05d4\u05d5\u05e4\u05da \u05d0\u05d5\u05ea\u05d9 \u05dc\u05d0\u05d2\u05e8\u05e1\u05d9\u05d1\u05d9 \u05d5\u05d2\u05dd \u05dc\u05d0 \u05d4\u05d0\u05d5\u05e4\u05d5\u05e8\u05d9\u05d4 \u05e9\u05d4\u05d5\u05e4\u05db\u05ea \u05d0\u05d5\u05ea\u05d9 \u05dc\u05d6\u05d4\u05d9\u05e8 \u05d1\u05de\u05d9\u05d5\u05d7\u05d3, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05e0\u05e9\u05d0\u05e8 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1-LYFT: \u05e7\u05e0\u05d9\u05ea\u05d9 \u05d1-16.78, \u05d4\u05de\u05d7\u05d9\u05e8 \u05e2\u05db\u05e9\u05d9\u05d5 15.37, \u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05dc 8.4% \u05ea\u05d5\u05da 22 \u05d9\u05d5\u05dd, \u05d5\u05d9\u05e8\u05d9\u05d3\u05ea \u05de\u05d7\u05d9\u05e8 \u05db\u05e9\u05dc\u05e2\u05e6\u05de\u05d4 \u05d0\u05d9\u05e0\u05d4 \u05e1\u05d9\u05d1\u05d4 \u05dc\u05de\u05db\u05d5\u05e8. \u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 2.26 \u05de\u05e1\u05e7\u05e8\u05df \u05d0\u05d5\u05ea\u05d9 \u05d9\u05d5\u05ea\u05e8 \u05de\u05e9\u05d4\u05d5\u05d0 \u05de\u05dc\u05d4\u05d9\u05d1 \u05d0\u05d5\u05ea\u05d9, \u05db\u05d9 \u05dc\u05de\u05d3\u05ea\u05d9 \u05e9\u05db\u05e9\u05de\u05e9\u05d4\u05d5 \u05e0\u05e8\u05d0\u05d4 \u05d6\u05d5\u05dc \u05de\u05d3\u05d9, \u05d4\u05e9\u05d0\u05dc\u05d4 \u05d4\u05e8\u05d0\u05e9\u05d5\u05e0\u05d4 \u05d4\u05d9\u05d0 \u05de\u05d4 \u05d4\u05e9\u05d5\u05e7 \u05d9\u05d5\u05d3\u05e2 \u05e9\u05d0\u05e0\u05d9 \u05dc\u05d0 \u05d9\u05d5\u05d3\u05e2. \u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e9\u05dc 0.35 \u05e0\u05d5\u05ea\u05df \u05dc\u05d9 \u05de\u05e2\u05d8 \u05d4\u05d2\u05e0\u05d4, \u05d0\u05d1\u05dc \u05d1\u05dc\u05d9 \u05e8\u05d0\u05d9\u05d4 \u05e9\u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d4\u05dd \u05d7\u05d5\u05d6\u05e8\u05d9\u05dd, \u05d5\u05db\u05e9\u05ea\u05d6\u05e8\u05d9\u05dd \u05d4\u05de\u05d6\u05d5\u05de\u05e0\u05d9\u05dd \u05d4\u05d7\u05d5\u05e4\u05e9\u05d9, \u05d4\u05d4\u05d5\u05df \u05d4\u05e2\u05e6\u05de\u05d9 \u05d5\u05d4\u05d4\u05db\u05e0\u05e1\u05d5\u05ea \u05d7\u05e1\u05e8\u05d9\u05dd \u05d1\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd, \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d5\u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3 \u05d5\u05dc\u05d0 \u05de\u05e7\u05e6\u05e5. \u05db\u05e4\u05d9 \u05e9\u05db\u05ea\u05d1\u05ea\u05d9 \u05d1'\u05d4\u05d3\u05d1\u05e8 \u05d4\u05d7\u05e9\u05d5\u05d1 \u05d1\u05d9\u05d5\u05ea\u05e8', \u05d0\u05d9\u05df \u05d6\u05d4 \u05de\u05d4 \u05e9\u05e7\u05d5\u05e0\u05d9\u05dd \u05d0\u05dc\u05d0 \u05de\u05d4 \u05e9\u05e9\u05d9\u05dc\u05de\u05ea, \u05d5\u05d0\u05e0\u05d9 \u05e2\u05d3\u05d9\u05d9\u05df \u05dc\u05d0 \u05d9\u05db\u05d5\u05dc \u05dc\u05d5\u05de\u05e8 \u05e9\u05e9\u05d9\u05dc\u05de\u05ea\u05d9 \u05e2\u05d1\u05d5\u05e8 \u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05e2\u05de\u05d9\u05d3\u05d9\u05dd.",
+      "criteria_passed": [
+        "Debt to equity of 0.35 is below the 1.0 gate",
+        "P/E of 2.26 is far below the 20.0 median P/E in the snapshot",
+        "Earnings are reported positive, since the P/E and earnings yield are positive",
+        "Market temperature is Neutral, not Hot, so there is no cycle-driven trim trigger"
+      ],
+      "criteria_failed": [
+        "Free cash flow yield is reported as 0.0% and cannot be verified as meaningful",
+        "Durability of earnings cannot be confirmed from the snapshot",
+        "Book equity and revenue are not in the snapshot, so the thesis-break checks on them could not be performed"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 18,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "Rule number one: most things will prove to be cyclical. Rule number two: some of the greatest opportunities for gain and loss come when other people forget rule number one."
+    },
+    "input_tokens": 564,
+    "output_tokens": 3029,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1134,
+    "prompt_sha256": "f63e1d1cab5aaca3e2aaed07b797b7bbee2faf17eb60e0faa7a6f5fed0126713"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "PPC",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:55:43.880913+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "PPC",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "The market sees a cyclical food producer on a low multiple (P/E 6.6) and a very large trailing dividend yield (27.9%). The low multiple looks like either a bargain or a sign that earnings are near a peak. Most people read the headline yield as income they can count on.",
+        "non_consensus_view": "I treat the 27.9% dividend yield as a warning, not a gift. A yield that high on a trailing basis almost certainly includes payouts that will not recur, though the snapshot does not itemise them. The numbers I do trust are the 15.1% earnings yield, the 9.2% free-cash-flow yield and debt-to-equity of 0.88, which is inside the 1.0 gate. I own it because of that earnings and cash-flow cushion, not because of the dividend.",
+        "why_consensus_might_be_wrong": "If investors extrapolate current profits, they overpay for a cyclical business. If they assume the multiple is low only because of pessimism, they miss that low multiples often mark peak earnings. Either could be wrong here. The gap between the 15.1% earnings yield and the 9.2% FCF yield also says some earnings are not converting to cash. The snapshot does not say why."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings hold near current levels and the market keeps paying a modest multiple; cash flow supports the stock",
+            "probability_pct": 45.0,
+            "return_pct": 20.0
+          },
+          {
+            "scenario": "Earnings fade as the cycle normalises; the multiple stays low and the stock goes sideways",
+            "probability_pct": 35.0,
+            "return_pct": 2.0
+          },
+          {
+            "scenario": "Sharp earnings downturn with leverage amplifying the damage and a lost dividend",
+            "probability_pct": 20.0,
+            "return_pct": -22.0
+          }
+        ],
+        "expected_return_pct": 5.3
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "Current earnings are not a cyclical peak; the snapshot gives no multi-year earnings history, so I cannot verify this",
+          "The 27.9% dividend yield is largely non-recurring; the snapshot does not break it down",
+          "Debt-to-equity of 0.88 stays below 1.0 and book equity stays positive",
+          "The FCF yield of 9.2% is a fair measure of cash generation",
+          "The broader market, with a median P/E of 20.0 and 45% of companies reporting net losses, does not slide into a credit-driven downturn",
+          "Credit spreads, lending standards and IPO activity are not in the snapshot, so my cycle read rests on thin evidence"
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.5,
+      "thesis_en": "Before looking at the stock, I look at the pendulum. The temperature read is Neutral: median P/E is 20.0, 45% of companies report net losses, and median debt-to-equity is 0.36. That is neither euphoria nor panic, so I stay selective. I own this name with a modest gain from an entry at 27.98, and I do not need to act. At 6.6 times earnings, a 15.1% earnings yield and 9.2% FCF yield, I am being paid fairly, and debt-to-equity of 0.88 sits inside my 1.0 limit. I will not lean on the 27.9% dividend yield, because a number that large usually does not repeat. It is also a cyclical business, and low multiples can be a sign of peak earnings, which the snapshot cannot rule out. So I hold, I do not add, and I remember that you can't predict, you can prepare.",
+      "thesis_he": "\u05dc\u05e4\u05e0\u05d9 \u05e9\u05d0\u05e0\u05d9 \u05de\u05e1\u05ea\u05db\u05dc \u05e2\u05dc \u05d4\u05de\u05e0\u05d9\u05d4, \u05d0\u05e0\u05d9 \u05d1\u05d5\u05d3\u05e7 \u05d0\u05d9\u05e4\u05d4 \u05e0\u05de\u05e6\u05d0 \u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea. \u05e7\u05e8\u05d9\u05d0\u05ea \u05d4\u05d8\u05de\u05e4\u05e8\u05d8\u05d5\u05e8\u05d4 \u05d4\u05d9\u05d0 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9\u05ea: \u05de\u05db\u05e4\u05d9\u05dc \u05d4\u05e8\u05d5\u05d5\u05d7 \u05d4\u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05d4\u05d5\u05d0 20.0, 45% \u05de\u05d4\u05d7\u05d1\u05e8\u05d5\u05ea \u05de\u05d3\u05d5\u05d5\u05d7\u05d5\u05ea \u05e2\u05dc \u05d4\u05e4\u05e1\u05d3 \u05e0\u05e7\u05d9, \u05d5\u05d4\u05d9\u05d7\u05e1 \u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05e9\u05dc \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05d4\u05d5\u05d0 0.36. \u05d6\u05d5 \u05dc\u05d0 \u05d0\u05d5\u05e4\u05d5\u05e8\u05d9\u05d4 \u05d5\u05dc\u05d0 \u05e4\u05d0\u05e0\u05d9\u05e7\u05d4, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05e0\u05e9\u05d0\u05e8 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1\u05de\u05e0\u05d9\u05d4 \u05e2\u05dd \u05e8\u05d5\u05d5\u05d7 \u05e6\u05e0\u05d5\u05e2 \u05de\u05db\u05e0\u05d9\u05e1\u05d4 \u05d1-27.98, \u05d5\u05d0\u05d9\u05df \u05dc\u05d9 \u05e6\u05d5\u05e8\u05da \u05dc\u05de\u05d4\u05e8 \u05dc\u05e4\u05e2\u05d5\u05dc. \u05d1\u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 6.6, \u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 15.1% \u05d5\u05ea\u05e9\u05d5\u05d0\u05ea \u05ea\u05d6\u05e8\u05d9\u05dd \u05d7\u05d5\u05e4\u05e9\u05d9 \u05e9\u05dc 9.2%, \u05d0\u05e0\u05d9 \u05de\u05e7\u05d1\u05dc \u05ea\u05de\u05d5\u05e8\u05d4 \u05d4\u05d5\u05d2\u05e0\u05ea, \u05d5\u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e9\u05dc 0.88 \u05e0\u05de\u05e6\u05d0 \u05d1\u05ea\u05d5\u05da \u05d4\u05d2\u05d1\u05d5\u05dc \u05e9\u05dc\u05d9 \u05e9\u05dc 1.0. \u05d0\u05e0\u05d9 \u05dc\u05d0 \u05e0\u05e9\u05e2\u05df \u05e2\u05dc \u05ea\u05e9\u05d5\u05d0\u05ea \u05d4\u05d3\u05d9\u05d1\u05d9\u05d3\u05e0\u05d3 \u05e9\u05dc 27.9%, \u05db\u05d9 \u05de\u05e1\u05e4\u05e8 \u05d2\u05d3\u05d5\u05dc \u05db\u05dc \u05db\u05da \u05d1\u05d3\u05e8\u05da \u05db\u05dc\u05dc \u05dc\u05d0 \u05d7\u05d5\u05d6\u05e8 \u05e2\u05dc \u05e2\u05e6\u05de\u05d5. \u05d6\u05d4 \u05d2\u05dd \u05e2\u05e1\u05e7 \u05de\u05d7\u05d6\u05d5\u05e8\u05d9, \u05d5\u05de\u05db\u05e4\u05d9\u05dc\u05d9\u05dd \u05e0\u05de\u05d5\u05db\u05d9\u05dd \u05e2\u05e9\u05d5\u05d9\u05d9\u05dd \u05dc\u05d4\u05e2\u05d9\u05d3 \u05e2\u05dc \u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d1\u05e9\u05d9\u05d0, \u05de\u05d4 \u05e9\u05d4\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u05db\u05d0\u05df \u05dc\u05d0 \u05de\u05d0\u05e4\u05e9\u05e8\u05d9\u05dd \u05dc\u05e9\u05dc\u05d5\u05dc. \u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7, \u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3, \u05d5\u05e0\u05d6\u05db\u05e8 \u05e9\"\u05d0\u05d9 \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d7\u05d6\u05d5\u05ea, \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d4\u05ea\u05db\u05d5\u05e0\u05df\".",
+      "criteria_passed": [
+        "Debt-to-equity 0.88 is below the 1.0 gate",
+        "P/E 6.6 with earnings yield 15.1%, a wide cushion against the 5.0% Neutral-cycle screen floor",
+        "FCF yield 9.2% is positive",
+        "Market temperature Neutral: no hot-cycle trigger to trim or exit",
+        "No thesis break visible in the snapshot; the price is above entry with a 7.11% unrealised return"
+      ],
+      "criteria_failed": [
+        "The 27.9% dividend yield cannot be verified as recurring, so it is given no weight",
+        "Multi-year earnings history is not in the snapshot, so I cannot rule out peak earnings",
+        "Credit spreads, lending standards and IPO data are not in the snapshot, so the cycle read is incomplete",
+        "The snapshot does not report whether book equity is positive or whether the latest year was profitable; I only see the P/E"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 18,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "You can't predict. You can prepare."
+    },
+    "input_tokens": 570,
+    "output_tokens": 3159,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1157,
+    "prompt_sha256": "475b84a7b0fde6a156edcc76503699673449e9835a24b6cc6ce70259c1b99b32"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "UPWK",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:55:44.245020+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "UPWK",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "The market treats UPWK as a business under a cloud. The stock is down about 7.8% from my entry 12 days ago, and the price implies investors doubt that its earnings are durable. The snapshot does not say why, so I cannot name the specific worry.",
+        "non_consensus_view": "At a reported P/E of 8.43 and an earnings yield of 11.86%, the price already assumes a good deal of disappointment. In a Neutral market where the median P/E is 20.0, I am paid to wait through the uncertainty, provided the earnings are real and the balance sheet is as clean as reported.",
+        "why_consensus_might_be_wrong": "Pessimism that is fully priced in can be a source of return. The snapshot does not tell me the cause of the pessimism, whether it is structural or temporary. If the earnings base holds, a low multiple leaves room for error. If the earnings are eroding, the low multiple is a trap. I cannot tell which from the data in front of me, so I will not claim to."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings hold and the multiple partly re-rates toward the market median",
+            "probability_pct": 35.0,
+            "return_pct": 40.0
+          },
+          {
+            "scenario": "Earnings roughly stable, the stock drifts sideways, and I collect the patience premium",
+            "probability_pct": 40.0,
+            "return_pct": 5.0
+          },
+          {
+            "scenario": "Earnings erode structurally and the low multiple proves to be a value trap",
+            "probability_pct": 25.0,
+            "return_pct": -35.0
+          }
+        ],
+        "expected_return_pct": 7.25
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "I assume the reported P/E of 8.43 rests on durable earnings, but the snapshot gives no revenue or earnings trend.",
+          "The free cash flow yield of 27.2% is unusually high and I cannot verify its quality from this snapshot, so I give it little weight.",
+          "Debt-to-equity is reported as 0.0. I cannot tell from the snapshot whether that is a true absence of debt or an untagged field, and an untagged field is not a debt-free company.",
+          "Book equity and full-year profitability are not shown, so I cannot confirm that the thesis-break checks pass.",
+          "I do not know why the price has fallen since entry. After 12 days that is too short to read as signal either way.",
+          "I make no macro forecast. The thesis only needs earnings to hold, not a specific market outcome."
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.45,
+      "thesis_en": "The pendulum reads Neutral: the market median P/E is about 20.0, and 45% of companies report negative net income. That is neither euphoria nor panic, so I stay selective and don't force anything. I own UPWK, and at a P/E of 8.43 and an earnings yield of 11.86% against a 5.0% floor for this posture, the price leaves a real margin of safety, provided the earnings are durable. A 7.8% decline in 12 days is volatility, not evidence, and it does not break my thesis. I also cannot verify the trend in earnings or the real state of the balance sheet, so I will hold the position and neither add nor trim it. As I have said, you can't predict, but you can prepare.",
+      "thesis_he": "\u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea \u05e0\u05de\u05e6\u05d0\u05ea \u05d1\u05de\u05e6\u05d1 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9: \u05de\u05db\u05e4\u05d9\u05dc \u05d4\u05e8\u05d5\u05d5\u05d7 \u05d4\u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05d1\u05e9\u05d5\u05e7 \u05e2\u05d5\u05de\u05d3 \u05e2\u05dc \u05db-20, \u05d5-45% \u05de\u05d4\u05d7\u05d1\u05e8\u05d5\u05ea \u05de\u05d3\u05d5\u05d5\u05d7\u05d5\u05ea \u05e2\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e0\u05e7\u05d9 \u05e9\u05dc\u05d9\u05dc\u05d9. \u05d6\u05d5 \u05dc\u05d0 \u05d0\u05d5\u05e4\u05d5\u05e8\u05d9\u05d4 \u05d5\u05dc\u05d0 \u05e4\u05d0\u05e0\u05d9\u05e7\u05d4, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05e0\u05e9\u05d0\u05e8 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9 \u05d5\u05dc\u05d0 \u05de\u05db\u05e8\u05d9\u05d7 \u05e9\u05d5\u05dd \u05d3\u05d1\u05e8. UPWK \u05db\u05d1\u05e8 \u05d1\u05ea\u05d9\u05e7 \u05e9\u05dc\u05d9, \u05d5\u05d1\u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 8.43 \u05d5\u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 11.86% \u05de\u05d5\u05dc \u05e8\u05e3 \u05e9\u05dc 5.0% \u05dc\u05ea\u05e0\u05d5\u05d7\u05d4 \u05d4\u05e0\u05d5\u05db\u05d7\u05d9\u05ea, \u05d4\u05de\u05d7\u05d9\u05e8 \u05de\u05e9\u05d0\u05d9\u05e8 \u05de\u05e8\u05d5\u05d5\u05d7 \u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05d0\u05de\u05d9\u05ea\u05d9, \u05d1\u05ea\u05e0\u05d0\u05d9 \u05e9\u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d9\u05e6\u05d9\u05d1\u05d9\u05dd. \u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05dc 7.8% \u05ea\u05d5\u05da 12 \u05d9\u05d5\u05dd \u05d4\u05d9\u05d0 \u05ea\u05e0\u05d5\u05d3\u05ea\u05d9\u05d5\u05ea \u05d5\u05dc\u05d0 \u05e8\u05d0\u05d9\u05d4, \u05d5\u05d4\u05d9\u05d0 \u05dc\u05d0 \u05e9\u05d5\u05d1\u05e8\u05ea \u05d0\u05ea \u05d4\u05ea\u05d6\u05d4. \u05de\u05e6\u05d3 \u05e9\u05e0\u05d9, \u05d0\u05e0\u05d9 \u05dc\u05d0 \u05d9\u05db\u05d5\u05dc \u05dc\u05d0\u05de\u05ea \u05d0\u05ea \u05de\u05d2\u05de\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd \u05d0\u05d5 \u05d0\u05ea \u05de\u05e6\u05d1 \u05d4\u05de\u05d0\u05d6\u05df \u05d4\u05d0\u05de\u05d9\u05ea\u05d9, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d0\u05ea \u05d4\u05e4\u05d5\u05d6\u05d9\u05e6\u05d9\u05d4: \u05dc\u05d0 \u05de\u05d5\u05e1\u05d9\u05e3 \u05d5\u05dc\u05d0 \u05de\u05e7\u05e6\u05e5. \u05db\u05e4\u05d9 \u05e9\u05d0\u05e0\u05d9 \u05ea\u05de\u05d9\u05d3 \u05d0\u05d5\u05de\u05e8, \u05d0\u05d9 \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d7\u05d6\u05d5\u05ea, \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d4\u05ea\u05db\u05d5\u05e0\u05df.",
+      "criteria_passed": [
+        "P/E of 8.43 is far below the market median P/E of about 20.0",
+        "Earnings yield of 11.86% is well above the 5.0% floor for a Neutral posture",
+        "Reported debt-to-equity of 0.0 is under the 1.0 gate (caveat: cannot confirm it is not simply untagged)",
+        "Market temperature is Neutral, so selective holding of an existing position is consistent with posture"
+      ],
+      "criteria_failed": [
+        "Book equity not shown in the snapshot, so the positive-equity check could not be performed",
+        "Full-year profit or loss not shown, so that thesis-break check could not be performed",
+        "Revenue and earnings trend not shown, so durability of earnings is unverified",
+        "Quality of the 27.2% free cash flow yield cannot be verified from this data"
+      ],
+      "position_size_pct": 3.5,
+      "expected_holding_period_months": 24,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [
+          13.4,
+          16.8
+        ],
+        "full_exit_price": null,
+        "reverse_trigger_price": null
+      },
+      "marks_quote_relevant": "You can't predict. You can prepare."
+    },
+    "input_tokens": 562,
+    "output_tokens": 3235,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1132,
+    "prompt_sha256": "ccf9ac9dbc4c1946f061e16ccd0fb668a59c4d46a74ce20741c77d7e15bccf47"
+  },
+  {
+    "agent": "howard_marks",
+    "ticker": "HRTG",
+    "schema": "MarksMemo",
+    "timestamp": "2026-12-23T15:56:03.323304+00:00",
+    "model": "claude-sonnet-5-5",
+    "memo": {
+      "ticker": "HRTG",
+      "decision": "HOLD",
+      "asset_type": "Public Equity",
+      "market_temperature_score": "Neutral",
+      "market_temperature_indicators": {},
+      "current_cycle_phase_estimate": "Mid-cycle",
+      "posture_recommendation": "Selective",
+      "second_level_thinking": {
+        "consensus_view": "A price-to-earnings multiple of 4.92 and a 20.33% earnings yield are the market's way of saying that these earnings are not to be trusted. A stock that cheap is usually cheap for a reason, so the consensus treats the profits as peak or non-recurring.",
+        "non_consensus_view": "The snapshot shows debt-to-equity of 0.1176, a free cash flow yield of 18.90% and an earnings yield far above the 5.0% floor my Neutral posture requires. If the earnings are even half durable, the price already discounts a lot of bad news. I own the shares and the price has been less kind than the thesis, but a 7.96% drawdown in 47 days is not a broken thesis.",
+        "why_consensus_might_be_wrong": "Skepticism can be pushed too far. When everyone assumes earnings must mean-revert immediately, the price can embed more pessimism than the facts justify. Equally, the consensus may be right, and that is the risk I have to respect. The market is not hot (median P/E of 20.02, and 45.5% of the universe has negative net income), so I am not being paid to be heroic, only to be sensible."
+      },
+      "risk_adjusted_return_analysis": {
+        "scenarios": [
+          {
+            "scenario": "Earnings prove durable and the multiple re-rates toward the market median",
+            "probability_pct": 35.0,
+            "return_pct": 25.0
+          },
+          {
+            "scenario": "Earnings normalize lower; the shares drift and the low multiple partly holds",
+            "probability_pct": 40.0,
+            "return_pct": 8.0
+          },
+          {
+            "scenario": "Earnings reverse sharply; the low multiple was a warning, not a bargain",
+            "probability_pct": 25.0,
+            "return_pct": -30.0
+          }
+        ],
+        "expected_return_pct": 4.45
+      },
+      "i_dont_know_check": {
+        "key_assumptions": [
+          "The reported earnings yield of 20.33% is a fair reflection of recurring earnings, which I cannot verify from this snapshot",
+          "Book equity is positive and the latest full year was not a loss; neither is shown in the data I was given, so I could not check them",
+          "The business line, its earnings volatility and any tail risks are not described in the snapshot and I am not assuming them",
+          "The market stays in a Neutral posture rather than swinging hot or cold",
+          "Debt-to-equity of 0.1176 captures the true leverage; whether other obligations sit outside this figure is not shown"
+        ],
+        "thesis_robust_to_multiple_futures": false
+      },
+      "confidence": 0.5,
+      "thesis_en": "Before the stock, the pendulum: with median P/E at 20.02, median debt-to-equity at 0.36 and a Neutral posture, this is neither a market to be aggressive in nor one to flee, so I stay selective. I own HRTG, and at a 4.92 P/E, a 20.33% earnings yield and 0.1176 debt-to-equity, the price sits well inside the earnings-yield floor I demand, so a 7.96% loss since entry is not a reason to sell; price decline alone is never a sell trigger. But I am honest about the gaps: book equity and full-year profitability are not in this snapshot, and a multiple this low means the market doubts the earnings, so I will not add until I can verify them. I hold at a modest size and let the second-level question, whether the skeptics are overdoing it, play out. You can't predict; you can prepare.",
+      "thesis_he": "\u05dc\u05e4\u05e0\u05d9 \u05d4\u05de\u05e0\u05d9\u05d4, \u05d4\u05de\u05d8\u05d5\u05d8\u05dc\u05ea: \u05e2\u05dd \u05de\u05db\u05e4\u05d9\u05dc \u05e8\u05d5\u05d5\u05d7 \u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05e9\u05dc 20.02, \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05d7\u05e6\u05d9\u05d5\u05e0\u05d9 \u05e9\u05dc 0.36 \u05d5\u05ea\u05e0\u05d5\u05d7\u05d4 \u05e0\u05d9\u05d8\u05e8\u05dc\u05d9\u05ea, \u05d6\u05d5 \u05dc\u05d0 \u05e1\u05d1\u05d9\u05d1\u05d4 \u05dc\u05d0\u05d2\u05e8\u05e1\u05d9\u05d1\u05d9\u05d5\u05ea \u05d5\u05d2\u05dd \u05dc\u05d0 \u05e1\u05d9\u05d1\u05d4 \u05dc\u05d1\u05e8\u05d5\u05d7, \u05d5\u05dc\u05db\u05df \u05d0\u05e0\u05d9 \u05e0\u05e9\u05d0\u05e8 \u05e1\u05dc\u05e7\u05d8\u05d9\u05d1\u05d9. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1-HRTG, \u05d5\u05d1\u05de\u05db\u05e4\u05d9\u05dc \u05e9\u05dc 4.92, \u05ea\u05e9\u05d5\u05d0\u05ea \u05e8\u05d5\u05d5\u05d7 \u05e9\u05dc 20.33% \u05d5\u05d9\u05d7\u05e1 \u05d7\u05d5\u05d1 \u05dc\u05d4\u05d5\u05df \u05e9\u05dc 0.1176, \u05d4\u05de\u05d7\u05d9\u05e8 \u05e0\u05de\u05e6\u05d0 \u05d4\u05e8\u05d7\u05e7 \u05d1\u05ea\u05d5\u05da \u05e8\u05e3 \u05ea\u05e9\u05d5\u05d0\u05ea \u05d4\u05e8\u05d5\u05d5\u05d7 \u05e9\u05d0\u05e0\u05d9 \u05d3\u05d5\u05e8\u05e9. \u05d9\u05e8\u05d9\u05d3\u05d4 \u05e9\u05dc 7.96% \u05de\u05d0\u05d6 \u05d4\u05db\u05e0\u05d9\u05e1\u05d4 \u05d0\u05d9\u05e0\u05d4 \u05e1\u05d9\u05d1\u05d4 \u05dc\u05de\u05db\u05d5\u05e8, \u05db\u05d9 \u05d9\u05e8\u05d9\u05d3\u05ea \u05de\u05d7\u05d9\u05e8 \u05dc\u05d1\u05d3\u05d4 \u05d0\u05e3 \u05e4\u05e2\u05dd \u05d0\u05d9\u05e0\u05d4 \u05d8\u05e8\u05d9\u05d2\u05e8 \u05de\u05db\u05d9\u05e8\u05d4. \u05d0\u05d1\u05dc \u05d0\u05e0\u05d9 \u05db\u05df \u05de\u05db\u05d9\u05e8 \u05d1\u05e4\u05e2\u05e8\u05d9\u05dd: \u05d4\u05d4\u05d5\u05df \u05d4\u05e2\u05e6\u05de\u05d9 \u05d5\u05d4\u05e8\u05d5\u05d5\u05d7\u05d9\u05d5\u05ea \u05d4\u05e9\u05e0\u05ea\u05d9\u05ea \u05d0\u05d9\u05e0\u05dd \u05de\u05d5\u05e4\u05d9\u05e2\u05d9\u05dd \u05d1\u05e0\u05ea\u05d5\u05e0\u05d9\u05dd, \u05d5\u05de\u05db\u05e4\u05d9\u05dc \u05e0\u05de\u05d5\u05da \u05db\u05dc \u05db\u05da \u05d0\u05d5\u05de\u05e8 \u05e9\u05d4\u05e9\u05d5\u05e7 \u05de\u05e4\u05e7\u05e4\u05e7 \u05d1\u05e8\u05d5\u05d5\u05d7\u05d9\u05dd, \u05d5\u05dc\u05db\u05df \u05dc\u05d0 \u05d0\u05d5\u05e1\u05d9\u05e3 \u05e2\u05d3 \u05e9\u05d0\u05d5\u05db\u05dc \u05dc\u05d0\u05de\u05ea \u05d0\u05d5\u05ea\u05dd. \u05d0\u05e0\u05d9 \u05de\u05d7\u05d6\u05d9\u05e7 \u05d1\u05d2\u05d5\u05d3\u05dc \u05de\u05ea\u05d5\u05df \u05d5\u05e0\u05d5\u05ea\u05df \u05dc\u05e9\u05d0\u05dc\u05d4 \u05d1\u05e8\u05de\u05d4 \u05d4\u05e9\u05e0\u05d9\u05d9\u05d4, \u05d4\u05d0\u05dd \u05d4\u05e1\u05e4\u05e7\u05e0\u05d9\u05dd \u05de\u05d2\u05d6\u05d9\u05de\u05d9\u05dd, \u05dc\u05d4\u05ea\u05d1\u05d4\u05e8. \u05d0\u05d9 \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d7\u05d6\u05d5\u05ea, \u05d0\u05e4\u05e9\u05e8 \u05dc\u05d4\u05ea\u05db\u05d5\u05e0\u05df.",
+      "criteria_passed": [
+        "Earnings yield 20.33% is far above the 5.0% Neutral-posture floor",
+        "P/E of 4.92 sits well below the market median of 20.02",
+        "Debt-to-equity of 0.1176 is within the 1.0 gate",
+        "Free cash flow yield of 18.90% supports the earnings figure",
+        "Market temperature is Neutral, so no hot-cycle forced trim"
+      ],
+      "criteria_failed": [
+        "Book equity sign not reported in snapshot; could not verify",
+        "Latest full-year profit or loss not reported in snapshot; could not verify",
+        "Business description and earnings durability not available in snapshot",
+        "No dividend (0.0% yield) provides no income while waiting"
+      ],
+      "position_size_pct": 3.0,
+      "expected_holding_period_months": 18,
+      "scaling_out_plan": {
+        "trim_at_price_levels": [
+          38.0,
+          42.0
+        ],
+        "full_exit_price": null,
+        "reverse_trigger_price": 27.0
+      },
+      "marks_quote_relevant": "You can't predict. You can prepare."
+    },
+    "input_tokens": 567,
+    "output_tokens": 2912,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 18177,
+    "prompt_chars": 1147,
+    "prompt_sha256": "e88eb4c40e088b32933a22f74141e073d7f53cf7a2f1441d2e990078b15cfbf0"
+  }
+]
